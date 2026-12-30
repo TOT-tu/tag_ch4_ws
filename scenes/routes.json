@@ -1,0 +1,68 @@
+{
+  "corridor": {
+    "world": "corridor",
+    "bodies": {
+      "hall": {
+        "start": [
+          1,
+          0.3
+        ],
+        "end": [
+          6,
+          0.3
+        ],
+        "speed_mps": 0.6,
+        "period_s": 16.666666666666668,
+        "map_margin_m": 1.3896446609406734,
+        "spawn_margin_m": 0.5392356378084917
+      },
+      "door": {
+        "start": [
+          -5.55,
+          0.6
+        ],
+        "end": [
+          -5.55,
+          3.6
+        ],
+        "speed_mps": 0.6,
+        "period_s": 10.0,
+        "map_margin_m": 0.13964466094067263,
+        "spawn_margin_m": 2.0715784070566827
+      }
+    }
+  },
+  "bookstore": {
+    "world": "default",
+    "bodies": {
+      "aisle": {
+        "start": [
+          -4.25,
+          1.55
+        ],
+        "end": [
+          -0.5,
+          1.55
+        ],
+        "speed_mps": 0.6,
+        "period_s": 12.5,
+        "map_margin_m": 0.439644660940674,
+        "spawn_margin_m": 3.639784179140199
+      },
+      "cross": {
+        "start": [
+          1,
+          -4
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "speed_mps": 0.6,
+        "period_s": 16.666666666666668,
+        "map_margin_m": 0.23964466094067227,
+        "spawn_margin_m": 1.7212287147340009
+      }
+    }
+  }
+}

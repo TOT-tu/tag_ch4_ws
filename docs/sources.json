@@ -1,0 +1,1996 @@
+{
+  "snapshot_commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+  "plugin_commit": "66cbe8698a3609c03c9cd75da93bf78fe9108aad",
+  "v5_capture_commit": "a0788ed908c139a0a378ac96fc562fe43501d761",
+  "v5_source": "TOT-tu/-tag_ch2_ws@102252fca8d4741e646cf8907b3467b86d2636e1 + V5A overlay",
+  "manifest_sha256": "604c008e9528e1dd8b975df9ee7dc994cabac60ae40edcbfed2564b671fca7b0",
+  "note": "commit identifies CH3 checkout. runs/ files are untracked V5 assets pinned by SHA256SUMS, not Git blobs. Deployment SHAs identify upstream builds.",
+  "deployment": {
+    "algorithm_source_sha": "8788888f2c51fc90838944ae62150d0e536112f2",
+    "explorer_source_sha": "293275e147c5638c207ff97320e39d273bdae2ec"
+  },
+  "files": [
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "AGENTS.md",
+      "path": "AGENTS.md",
+      "kind": "derived",
+      "source_sha256": "f9d90b3737dd5b1502a4dddef507c229c1d2eedf3cc403c4408fdd0db6ad5f46",
+      "sha256": "2af2197a64295d6e01bdffa1cb32bce11a82c019383234cf6881e3419f9dd0c8"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": ".gitignore",
+      "path": ".gitignore",
+      "kind": "derived",
+      "source_sha256": "17fbe3e17381884b114bf2a67e7aaa6a62a11c4550d45137087e40b116405090",
+      "sha256": "a361c71020c9daae6ad8d162e11e7572ea44b10ce9fffe4a4b47cb0326634f07"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/CMakeLists.txt",
+      "path": "src/tag_ch3_mppi_critics/CMakeLists.txt",
+      "kind": "git",
+      "source_sha256": "fd8bfac99fd5f395464e99261369479f1e6e180061637b402daa43fdffd07bb9",
+      "sha256": "fd8bfac99fd5f395464e99261369479f1e6e180061637b402daa43fdffd07bb9"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/README.md",
+      "path": "src/tag_ch3_mppi_critics/README.md",
+      "kind": "git",
+      "source_sha256": "a111799d1f24c5e8a54642cc59f94684616d028931957e8e2b5799b28b96f236",
+      "sha256": "a111799d1f24c5e8a54642cc59f94684616d028931957e8e2b5799b28b96f236"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/critics.cpp",
+      "path": "src/tag_ch3_mppi_critics/critics.cpp",
+      "kind": "git",
+      "source_sha256": "4f48346028607ee4c16164b6ff402746c729f269452ddbe08cdbbb33d19207cc",
+      "sha256": "4f48346028607ee4c16164b6ff402746c729f269452ddbe08cdbbb33d19207cc"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/critics.hpp",
+      "path": "src/tag_ch3_mppi_critics/critics.hpp",
+      "kind": "git",
+      "source_sha256": "3b4f4bf29fce33026ea5c0ad87d864aaaccf79fc25009a0e03dff95bb5bc804a",
+      "sha256": "3b4f4bf29fce33026ea5c0ad87d864aaaccf79fc25009a0e03dff95bb5bc804a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/critics.xml",
+      "path": "src/tag_ch3_mppi_critics/critics.xml",
+      "kind": "git",
+      "source_sha256": "a20ebcf7b66d549fb49b9320b6990879405eff934f8c4071ab58f1b435467e6f",
+      "sha256": "a20ebcf7b66d549fb49b9320b6990879405eff934f8c4071ab58f1b435467e6f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/package.xml",
+      "path": "src/tag_ch3_mppi_critics/package.xml",
+      "kind": "git",
+      "source_sha256": "bb9edeafaf58d5e9e72b6bb085b51e9bf35b01c6ae57047a6813ee17724dce68",
+      "sha256": "bb9edeafaf58d5e9e72b6bb085b51e9bf35b01c6ae57047a6813ee17724dce68"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_mppi_critics/verify.cpp",
+      "path": "src/tag_ch3_mppi_critics/verify.cpp",
+      "kind": "git",
+      "source_sha256": "3354c6e2548b4e2e075081d80400e08fb41630a31259c71b65f7d9c6bd081a89",
+      "sha256": "3354c6e2548b4e2e075081d80400e08fb41630a31259c71b65f7d9c6bd081a89"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/persistent_lifecycle_gate.py",
+      "path": "frozen/benchmark/scripts/persistent_lifecycle_gate.py",
+      "kind": "git",
+      "source_sha256": "49696de6d33ca0cdea8494a6bdb3e11894963cf40becd1247fa794d1a1662e2a",
+      "sha256": "49696de6d33ca0cdea8494a6bdb3e11894963cf40becd1247fa794d1a1662e2a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/lifecycle_gate_result.py",
+      "path": "frozen/benchmark/scripts/lifecycle_gate_result.py",
+      "kind": "git",
+      "source_sha256": "dc4f2018916e13c26e871fa11a34fffda6c0479084598a139ca3aa8ecb807af8",
+      "sha256": "dc4f2018916e13c26e871fa11a34fffda6c0479084598a139ca3aa8ecb807af8"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/evidence.py",
+      "path": "frozen/benchmark/scripts/evidence.py",
+      "kind": "git",
+      "source_sha256": "979fdcaadfc4f4754452e60b584e6358d7b1cd0e7fc0dc875b9b757a255bfacb",
+      "sha256": "979fdcaadfc4f4754452e60b584e6358d7b1cd0e7fc0dc875b9b757a255bfacb"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/runtime_guards.py",
+      "path": "frozen/benchmark/scripts/runtime_guards.py",
+      "kind": "git",
+      "source_sha256": "3c3d7796954b7ae2f4052f4f448a26e2b4fb245467cf45aa5c14812ba75fd13c",
+      "sha256": "3c3d7796954b7ae2f4052f4f448a26e2b4fb245467cf45aa5c14812ba75fd13c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/nav_stall_observer.py",
+      "path": "frozen/benchmark/scripts/nav_stall_observer.py",
+      "kind": "git",
+      "source_sha256": "5999ad547c4702b9be27277b0cdcf31a29537561416713b0368fc89a78e2362a",
+      "sha256": "5999ad547c4702b9be27277b0cdcf31a29537561416713b0368fc89a78e2362a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/nav_stall_observer_bookstore_velocity_v1.json",
+      "path": "frozen/benchmark/scripts/nav_stall_observer_bookstore_velocity_v1.json",
+      "kind": "git",
+      "source_sha256": "3fc84b9a2ef7b59adcf3778bfb6cd31144b2ac854b1d42be9f4a9d7a845cf100",
+      "sha256": "3fc84b9a2ef7b59adcf3778bfb6cd31144b2ac854b1d42be9f4a9d7a845cf100"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/plan.py",
+      "path": "frozen/benchmark/scripts/plan.py",
+      "kind": "git",
+      "source_sha256": "86b10fe2feb21a31ba7c979807c3f27756c574dc43f8bd565ca89fc47135c86d",
+      "sha256": "86b10fe2feb21a31ba7c979807c3f27756c574dc43f8bd565ca89fc47135c86d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/metrics.py",
+      "path": "frozen/benchmark/scripts/metrics.py",
+      "kind": "git",
+      "source_sha256": "37e0d58d871d61ef3f56fe2ec1f466878826e17efa21df51406e9c42009263d3",
+      "sha256": "37e0d58d871d61ef3f56fe2ec1f466878826e17efa21df51406e9c42009263d3"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/geometry.py",
+      "path": "frozen/benchmark/scripts/geometry.py",
+      "kind": "git",
+      "source_sha256": "44d5fbebb4f3cd28b1a379d25c8a92fd6e3c6dd6c63e2158a150e62f6fb352bb",
+      "sha256": "44d5fbebb4f3cd28b1a379d25c8a92fd6e3c6dd6c63e2158a150e62f6fb352bb"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/scripts/maps.py",
+      "path": "frozen/benchmark/scripts/maps.py",
+      "kind": "git",
+      "source_sha256": "713d0acaf2440f8d0b60f6dfa9d588f65a78d79b26d20997e9192d0dda398b36",
+      "sha256": "713d0acaf2440f8d0b60f6dfa9d588f65a78d79b26d20997e9192d0dda398b36"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/config/fastdds_udp.xml",
+      "path": "frozen/benchmark/config/fastdds_udp.xml",
+      "kind": "git",
+      "source_sha256": "f435c40db74803f71f6f4c0359f4cf135b2b2beda66264a097135e0d804752f2",
+      "sha256": "f435c40db74803f71f6f4c0359f4cf135b2b2beda66264a097135e0d804752f2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/maps/audit.json",
+      "path": "frozen/benchmark/maps/audit.json",
+      "kind": "git",
+      "source_sha256": "d61f29e2600abdd2aafd082c18c1a4b8efe6886f9b0c21d1f41ac4803f361c8b",
+      "sha256": "d61f29e2600abdd2aafd082c18c1a4b8efe6886f9b0c21d1f41ac4803f361c8b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/maps/bookstore_world.pgm",
+      "path": "frozen/benchmark/maps/bookstore_world.pgm",
+      "kind": "git",
+      "source_sha256": "f0abd8ad83678ca8afa01730d1609ed0575ac86dd43ab39aa068df1c1af76b40",
+      "sha256": "f0abd8ad83678ca8afa01730d1609ed0575ac86dd43ab39aa068df1c1af76b40"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/maps/bookstore_world.yaml",
+      "path": "frozen/benchmark/maps/bookstore_world.yaml",
+      "kind": "git",
+      "source_sha256": "7081d0bfe6ad3cb4d19dcf03fd0604267030a59b6816398a6f09160ee12cbd4e",
+      "sha256": "7081d0bfe6ad3cb4d19dcf03fd0604267030a59b6816398a6f09160ee12cbd4e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/maps/corridor_world.pgm",
+      "path": "frozen/benchmark/maps/corridor_world.pgm",
+      "kind": "git",
+      "source_sha256": "d595342294f60f2147e39138470fd4bfa842c75b63a76760a830d94236277855",
+      "sha256": "d595342294f60f2147e39138470fd4bfa842c75b63a76760a830d94236277855"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/maps/corridor_world.yaml",
+      "path": "frozen/benchmark/maps/corridor_world.yaml",
+      "kind": "git",
+      "source_sha256": "f47043ff399b15f5e986b9ad9f760c15d244878e792ef6107134880e96834159",
+      "sha256": "f47043ff399b15f5e986b9ad9f760c15d244878e792ef6107134880e96834159"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/M0.yaml",
+      "path": "frozen/M0.yaml",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "f1d5edf638534b9705b72746e1e8c9ef06092c614d3852a1fa5ee719a3c12237",
+      "sha256": "f1d5edf638534b9705b72746e1e8c9ef06092c614d3852a1fa5ee719a3c12237"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/M3.yaml",
+      "path": "frozen/M3.yaml",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1a34f5d09f5a0bf6610a783680a280392e1f9423b63a86dfcb828c6cc673a05f",
+      "sha256": "1a34f5d09f5a0bf6610a783680a280392e1f9423b63a86dfcb828c6cc673a05f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/TAG_CH2_V645/deploy/deployment_manifest.json",
+      "path": "frozen/TAG_CH2_V645/deploy/deployment_manifest.json",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "89cd011138603c3f27bf54e91061e849bce72dd0a338876dea38431cc7f2e95b",
+      "sha256": "89cd011138603c3f27bf54e91061e849bce72dd0a338876dea38431cc7f2e95b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/TAG_CH2_V645/deploy/install/frontier_exploration_ros2/share/frontier_exploration_ros2/config/tag_ch2_full_plancost_da_direction_explorer.yaml",
+      "path": "frozen/TAG_CH2_V645/deploy/install/frontier_exploration_ros2/share/frontier_exploration_ros2/config/tag_ch2_full_plancost_da_direction_explorer.yaml",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "c9a86d481629a9f6d6d10d98fe341fd93338113aee569c1a3000194fb8b97ac9",
+      "sha256": "c9a86d481629a9f6d6d10d98fe341fd93338113aee569c1a3000194fb8b97ac9"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/TAG_CH2_V645/deploy/install/tag_ch2_ros_adapter/share/tag_ch2_ros_adapter/config/tag_ch2_full_plancost_da_direction.yaml",
+      "path": "frozen/TAG_CH2_V645/deploy/install/tag_ch2_ros_adapter/share/tag_ch2_ros_adapter/config/tag_ch2_full_plancost_da_direction.yaml",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1fa36499f9c10a4db13be84b921d721120afaaa19962c4d73281bda867a20486",
+      "sha256": "1fa36499f9c10a4db13be84b921d721120afaaa19962c4d73281bda867a20486"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/TAG_CH2_V645/deploy/install/tag_ch2_ros_adapter/share/tag_ch2_ros_adapter/config/tag_ch2_online_decision.yaml",
+      "path": "frozen/TAG_CH2_V645/deploy/install/tag_ch2_ros_adapter/share/tag_ch2_ros_adapter/config/tag_ch2_online_decision.yaml",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "0a070e56708a84a8a766a87a1c00f0395a6dfee8b958297e7f012df8878265e7",
+      "sha256": "0a070e56708a84a8a766a87a1c00f0395a6dfee8b958297e7f012df8878265e7"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/TAG_CH2_V645/deploy/install/tag_ch2_ros_adapter/share/tag_ch2_ros_adapter/launch/tag_ch2_online_decision.launch.py",
+      "path": "frozen/TAG_CH2_V645/deploy/install/tag_ch2_ros_adapter/share/tag_ch2_ros_adapter/launch/tag_ch2_online_decision.launch.py",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "683956e923ff87641293dc298db1bf4bf10af624afebaa1e1997dcab63cdcd54",
+      "sha256": "683956e923ff87641293dc298db1bf4bf10af624afebaa1e1997dcab63cdcd54"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/src/docs/chapter2/v647/release.json",
+      "path": "frozen/src/docs/chapter2/v647/release.json",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "469f3ab0b5e927bf4f70fda4978f436cbcc08d4a6ddd00a5ef38d4ab5a6c6b05",
+      "sha256": "469f3ab0b5e927bf4f70fda4978f436cbcc08d4a6ddd00a5ef38d4ab5a6c6b05"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/src/scripts/e2/config/bookstore_multistart_starts.json",
+      "path": "frozen/src/scripts/e2/config/bookstore_multistart_starts.json",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "4f6e2b6afcfc5a15bac4cb894af86d65c1e21f5b637311f8c30f5189701eac69",
+      "sha256": "4f6e2b6afcfc5a15bac4cb894af86d65c1e21f5b637311f8c30f5189701eac69"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/src/scripts/e2/config/corridor_multistart_starts.json",
+      "path": "frozen/src/scripts/e2/config/corridor_multistart_starts.json",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "e7e9936ffc291ee0c238719020f3322474d7aa0030f997f05d50f2abea4d967d",
+      "sha256": "e7e9936ffc291ee0c238719020f3322474d7aa0030f997f05d50f2abea4d967d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/src/scripts/e2/config/tag_ch2_online_explorer_full_plancost_da_direction.yaml",
+      "path": "frozen/src/scripts/e2/config/tag_ch2_online_explorer_full_plancost_da_direction.yaml",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "909bbd5608fa5d9105690ef919940973e7e42b8550484569d74948d2354c8f37",
+      "sha256": "909bbd5608fa5d9105690ef919940973e7e42b8550484569d74948d2354c8f37"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/src/scripts/eval49/benchmark.launch.py",
+      "path": "frozen/src/scripts/eval49/benchmark.launch.py",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "719f28e6488ade3d3ee0f10a62443e9340891fc8932a9e72a3d1846499e44838",
+      "sha256": "719f28e6488ade3d3ee0f10a62443e9340891fc8932a9e72a3d1846499e44838"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/src/scripts/eval49/methods.json",
+      "path": "frozen/src/scripts/eval49/methods.json",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "b552ad8457016d08ffa0c6bfe6f1d77bd41c1bb32d4d812861d68ca7a4fc53a6",
+      "sha256": "b552ad8457016d08ffa0c6bfe6f1d77bd41c1bb32d4d812861d68ca7a4fc53a6"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/bookstore.world",
+      "path": "frozen/worlds/bookstore/bookstore.world",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ff40af6491f64be438fbf6d40298d981ef7a5f5ffb7f4489aeee00d885121498",
+      "sha256": "ff40af6491f64be438fbf6d40298d981ef7a5f5ffb7f4489aeee00d885121498"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/materials/textures/aws_AirConditionerC_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/materials/textures/aws_AirConditionerC_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "36ab8c100d687f3ce5dbedec996667a7098b2bf53027e99ae7be9abf38ccd947",
+      "sha256": "36ab8c100d687f3ce5dbedec996667a7098b2bf53027e99ae7be9abf38ccd947"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "b8b6cabed9188465002071af7d2a719896ff03e2dd2ecc524dfdb5bbc52e344d",
+      "sha256": "b8b6cabed9188465002071af7d2a719896ff03e2dd2ecc524dfdb5bbc52e344d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "e9053a09cf975dcf3759bf8eb18de1034758e65500694ec7a01b0a4f3035296f",
+      "sha256": "e9053a09cf975dcf3759bf8eb18de1034758e65500694ec7a01b0a4f3035296f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "20efd67883dac3193cb6751857a5187391dc2cda48e961c7bb9550e27daef71c",
+      "sha256": "20efd67883dac3193cb6751857a5187391dc2cda48e961c7bb9550e27daef71c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_AirConditionerC_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3c73dabf403ef4a40a4b8d3a53a454e533b3294e88d3c8572aac5c9b2f62a911",
+      "sha256": "3c73dabf403ef4a40a4b8d3a53a454e533b3294e88d3c8572aac5c9b2f62a911"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/materials/textures/aws_Bicycle_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/materials/textures/aws_Bicycle_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "5ed65b54727c5d3a6655d1c8de7431813b14d583f5bd5f1e2cf37a02d69cc8b5",
+      "sha256": "5ed65b54727c5d3a6655d1c8de7431813b14d583f5bd5f1e2cf37a02d69cc8b5"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "640c417017210b60ab17ad91a5141b3f826aec61af22ee6e7b67719d82295a18",
+      "sha256": "640c417017210b60ab17ad91a5141b3f826aec61af22ee6e7b67719d82295a18"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "6c4f2f7749b8e295043008e40c8c91d97bead3e38503d819472b587935dccfc0",
+      "sha256": "6c4f2f7749b8e295043008e40c8c91d97bead3e38503d819472b587935dccfc0"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "135eb464d229e9c6749c59dd793786819ab818861df5577d6c5c4a6236c2684d",
+      "sha256": "135eb464d229e9c6749c59dd793786819ab818861df5577d6c5c4a6236c2684d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Bicycle_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ad9349a0b2d7dd25e42f1447bccd5c648af54979f0eeee73621f2769c29a8893",
+      "sha256": "ad9349a0b2d7dd25e42f1447bccd5c648af54979f0eeee73621f2769c29a8893"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/materials/textures/aws_BookA_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/materials/textures/aws_BookA_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "975941dc66718f856d19d30a372b8d9eb5d7313fbfcd73b32a2d30c718b3c293",
+      "sha256": "975941dc66718f856d19d30a372b8d9eb5d7313fbfcd73b32a2d30c718b3c293"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/meshes/aws_BookA_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/meshes/aws_BookA_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "97b2fd461552d17d0ab80f6dc0129a4c9cd2d879b4c12cbc849f1ecc297c7058",
+      "sha256": "97b2fd461552d17d0ab80f6dc0129a4c9cd2d879b4c12cbc849f1ecc297c7058"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/meshes/aws_BookA_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/meshes/aws_BookA_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "660686e6ceb7a4a7f99a09f8e83c864e9456e8ab6b3d20decf5209d6a54974a3",
+      "sha256": "660686e6ceb7a4a7f99a09f8e83c864e9456e8ab6b3d20decf5209d6a54974a3"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "a9a4152c51a51848fbecff57f886b35d33b997dd8ce5d967f90e052746074f4c",
+      "sha256": "a9a4152c51a51848fbecff57f886b35d33b997dd8ce5d967f90e052746074f4c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookA_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "5eec4843fa5b67bc5fd3a3216ca57b07d88b79610e9be8f58e8cd038ec100ac1",
+      "sha256": "5eec4843fa5b67bc5fd3a3216ca57b07d88b79610e9be8f58e8cd038ec100ac1"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/materials/textures/aws_BookB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/materials/textures/aws_BookB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "17fc77cc5185ff7f37f7cea9302599f809d06308d8ed214300598e1de29ed497",
+      "sha256": "17fc77cc5185ff7f37f7cea9302599f809d06308d8ed214300598e1de29ed497"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/materials/textures/aws_BookB_02.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/materials/textures/aws_BookB_02.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "913d1a25a6b5703cc6469b65588bbf933969e47a9a175b189af7450f728dc435",
+      "sha256": "913d1a25a6b5703cc6469b65588bbf933969e47a9a175b189af7450f728dc435"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/meshes/aws_BookB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/meshes/aws_BookB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "dba297a9cb053042595938d501007bb477fc11820cffbc1d42b4bea1517a229a",
+      "sha256": "dba297a9cb053042595938d501007bb477fc11820cffbc1d42b4bea1517a229a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/meshes/aws_BookB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/meshes/aws_BookB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1d7134e49f4cd43a8bc2e9c8f6b729c4d86adfed3e1e116f822a52916607ad0f",
+      "sha256": "1d7134e49f4cd43a8bc2e9c8f6b729c4d86adfed3e1e116f822a52916607ad0f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "352158116c3523791c150425c20470ad654018ad18b9bae7a227b3f8844a5459",
+      "sha256": "352158116c3523791c150425c20470ad654018ad18b9bae7a227b3f8844a5459"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "16d67ab79f74664e6ba572b363ed4dfce9cf5c0d3060ace9388b0ddf6496eb49",
+      "sha256": "16d67ab79f74664e6ba572b363ed4dfce9cf5c0d3060ace9388b0ddf6496eb49"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/materials/textures/aws_BookC_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/materials/textures/aws_BookC_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3788e4fd58fbae794b62ea4e0b3f13a7ef0b039c2f571058c8cd82c7cd8b87d5",
+      "sha256": "3788e4fd58fbae794b62ea4e0b3f13a7ef0b039c2f571058c8cd82c7cd8b87d5"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/meshes/aws_BookC_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/meshes/aws_BookC_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "46946403c6ce1c1e62e93bab684a16e7c8e3ef604170e326da2aee0b7b248b63",
+      "sha256": "46946403c6ce1c1e62e93bab684a16e7c8e3ef604170e326da2aee0b7b248b63"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/meshes/aws_BookC_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/meshes/aws_BookC_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3b815c15ab76a179a32274e71068ce70a497af85d279a34761a441915983d04b",
+      "sha256": "3b815c15ab76a179a32274e71068ce70a497af85d279a34761a441915983d04b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "87e888457f259c3c4e2037862325f6d911d09bb5c9ec02598dc4735e6198c4ca",
+      "sha256": "87e888457f259c3c4e2037862325f6d911d09bb5c9ec02598dc4735e6198c4ca"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookC_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1fa3d56bbc9e123dc464b4601f0eea25c800d340e3783b641923a8e7f7542847",
+      "sha256": "1fa3d56bbc9e123dc464b4601f0eea25c800d340e3783b641923a8e7f7542847"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/materials/textures/aws_BookD_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/materials/textures/aws_BookD_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "eb67ed042eb7bd6d54f27024e7eb726e59ce4fc787314103a7f9c0f722b7c546",
+      "sha256": "eb67ed042eb7bd6d54f27024e7eb726e59ce4fc787314103a7f9c0f722b7c546"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "56bbe619a3cab321ff3fe383f9b73706c7d93b552bd6fdcdd0ce847c4dd71280",
+      "sha256": "56bbe619a3cab321ff3fe383f9b73706c7d93b552bd6fdcdd0ce847c4dd71280"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "8a1bcfe0deb39e89a077d245d8d1c8c0e247bcc8cfabfed39a0135983d1e4d5c",
+      "sha256": "8a1bcfe0deb39e89a077d245d8d1c8c0e247bcc8cfabfed39a0135983d1e4d5c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ea47b3f09c6c09e920a1dca36eabc6ef9824b420c7ea1acdc4d67c9c747ebeb7",
+      "sha256": "ea47b3f09c6c09e920a1dca36eabc6ef9824b420c7ea1acdc4d67c9c747ebeb7"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookD_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3b9f16a31ee43b29d9624024cc12016dcb6ea66a314b8d18246af8622e528999",
+      "sha256": "3b9f16a31ee43b29d9624024cc12016dcb6ea66a314b8d18246af8622e528999"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/materials/textures/aws_BookE_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/materials/textures/aws_BookE_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "8e0d60c9e852b15ff9abe1fe72151616accc16cf547deb9a4d9a8780e37bbba7",
+      "sha256": "8e0d60c9e852b15ff9abe1fe72151616accc16cf547deb9a4d9a8780e37bbba7"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/materials/textures/aws_BookE_02.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/materials/textures/aws_BookE_02.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2f662a36cb05a1df5a935411aebd281e2e2b7e15cb92f6f3613ed94286a3d9c4",
+      "sha256": "2f662a36cb05a1df5a935411aebd281e2e2b7e15cb92f6f3613ed94286a3d9c4"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "bf098cd880d5c46438d137c96fb1b232eb80fdcf0581a04ac7257309015dc2eb",
+      "sha256": "bf098cd880d5c46438d137c96fb1b232eb80fdcf0581a04ac7257309015dc2eb"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "10858ca7867e7290445b6a5f18776ee74be40181ebf8222ad0f1c41a41d0c9ea",
+      "sha256": "10858ca7867e7290445b6a5f18776ee74be40181ebf8222ad0f1c41a41d0c9ea"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "15b616201b0650af2565cb2680dc317343b0d83726e16eb483f6caee6665f238",
+      "sha256": "15b616201b0650af2565cb2680dc317343b0d83726e16eb483f6caee6665f238"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookE_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "a65a2a12794547ea5b60a77ded1ce7c717b792d4cfe274f86deb5692176b7000",
+      "sha256": "a65a2a12794547ea5b60a77ded1ce7c717b792d4cfe274f86deb5692176b7000"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/materials/textures/aws_BookF_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/materials/textures/aws_BookF_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "12ae6b40721becce678393582ec21c2440ea155a99a3a96a50d116b95d55ee11",
+      "sha256": "12ae6b40721becce678393582ec21c2440ea155a99a3a96a50d116b95d55ee11"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "9bf18e0cc67b50de9affc5e750ed35753458282c4f2ed9d4d9fadf9d7cf31cf2",
+      "sha256": "9bf18e0cc67b50de9affc5e750ed35753458282c4f2ed9d4d9fadf9d7cf31cf2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "c2d3c624dba1e6361228adca0f73cfe5f0090184841ee609726880615ca1e45c",
+      "sha256": "c2d3c624dba1e6361228adca0f73cfe5f0090184841ee609726880615ca1e45c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "92908ffc9de722aaad66c3dcf292fceae9afdb16e7eb3c7193050773eb8cc0d3",
+      "sha256": "92908ffc9de722aaad66c3dcf292fceae9afdb16e7eb3c7193050773eb8cc0d3"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookF_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d9152562438fb2f63ea43ee0841c3b476b054e8eee1a76195bd93f943f02dde8",
+      "sha256": "d9152562438fb2f63ea43ee0841c3b476b054e8eee1a76195bd93f943f02dde8"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/materials/textures/aws_BookshelfA_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/materials/textures/aws_BookshelfA_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68",
+      "sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/materials/textures/aws_BookshelfA_02.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/materials/textures/aws_BookshelfA_02.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "17fc77cc5185ff7f37f7cea9302599f809d06308d8ed214300598e1de29ed497",
+      "sha256": "17fc77cc5185ff7f37f7cea9302599f809d06308d8ed214300598e1de29ed497"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/materials/textures/aws_BookshelfA_03.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/materials/textures/aws_BookshelfA_03.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "913d1a25a6b5703cc6469b65588bbf933969e47a9a175b189af7450f728dc435",
+      "sha256": "913d1a25a6b5703cc6469b65588bbf933969e47a9a175b189af7450f728dc435"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "22aa3a0558ce4df560338aec05e375bddf86d37d35e3576f17c62cca6dc1d5c2",
+      "sha256": "22aa3a0558ce4df560338aec05e375bddf86d37d35e3576f17c62cca6dc1d5c2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "423bf39455dc35237a14311b195ecbf3bf7004d86032ef377d9e52af22eabf54",
+      "sha256": "423bf39455dc35237a14311b195ecbf3bf7004d86032ef377d9e52af22eabf54"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "05f7ce00042a53f3196c020cc6a4fc3c56da3cdc464e45ebae67e0f58d6ee09d",
+      "sha256": "05f7ce00042a53f3196c020cc6a4fc3c56da3cdc464e45ebae67e0f58d6ee09d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfA_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1c473907659ef209f402810ccde947a58f8d2e53cf438cbef831d233b75a6a8c",
+      "sha256": "1c473907659ef209f402810ccde947a58f8d2e53cf438cbef831d233b75a6a8c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/materials/textures/aws_BookshelfB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/materials/textures/aws_BookshelfB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68",
+      "sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/materials/textures/aws_BookshelfB_02.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/materials/textures/aws_BookshelfB_02.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3788e4fd58fbae794b62ea4e0b3f13a7ef0b039c2f571058c8cd82c7cd8b87d5",
+      "sha256": "3788e4fd58fbae794b62ea4e0b3f13a7ef0b039c2f571058c8cd82c7cd8b87d5"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "7e4b32b63c9b26a27d27080404b17d4ebd66528a15c4807eb61cf0792cd8e88a",
+      "sha256": "7e4b32b63c9b26a27d27080404b17d4ebd66528a15c4807eb61cf0792cd8e88a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d5393f1c766637d355fb07e2f86617c0959389a3bb275aa16c04fd92cf81c5db",
+      "sha256": "d5393f1c766637d355fb07e2f86617c0959389a3bb275aa16c04fd92cf81c5db"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "28a705fd0f9c588cc05710eccbba90c5f5a4878162cd7243f2b1371b1eefa925",
+      "sha256": "28a705fd0f9c588cc05710eccbba90c5f5a4878162cd7243f2b1371b1eefa925"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1b5980d28f5a1584070ac504607baa01d8bce9bfffc3879dfebec57b325fd2bd",
+      "sha256": "1b5980d28f5a1584070ac504607baa01d8bce9bfffc3879dfebec57b325fd2bd"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/materials/textures/aws_BookshelfC_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/materials/textures/aws_BookshelfC_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68",
+      "sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d0584e6b04b8ad781d235ea1ce4861dadbdc16a33a3c597444ba6caf673e5591",
+      "sha256": "d0584e6b04b8ad781d235ea1ce4861dadbdc16a33a3c597444ba6caf673e5591"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "68658964ae4791682dc79bf2fd060c17d9c069808ceded01724fe2b60ab2974e",
+      "sha256": "68658964ae4791682dc79bf2fd060c17d9c069808ceded01724fe2b60ab2974e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "f99e9e2143c4b4b9a7a9454753282555f20f5789fe458a5373a0610b8958eb48",
+      "sha256": "f99e9e2143c4b4b9a7a9454753282555f20f5789fe458a5373a0610b8958eb48"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookshelfC_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "31aade0ceb2eda135b4b32b6aadaa04f90440ba0042cf72625b0db2f862f7335",
+      "sha256": "31aade0ceb2eda135b4b32b6aadaa04f90440ba0042cf72625b0db2f862f7335"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/materials/textures/aws_BookstoreLogo_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/materials/textures/aws_BookstoreLogo_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "83ac101b0dd7f1c250c8d7ce1bfde96f3844251b51b30a05986f0f89cd39bbc2",
+      "sha256": "83ac101b0dd7f1c250c8d7ce1bfde96f3844251b51b30a05986f0f89cd39bbc2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "753cd2f5749dc3f90309746d49e94e6329e3a03541d852df46a091f17669f1bd",
+      "sha256": "753cd2f5749dc3f90309746d49e94e6329e3a03541d852df46a091f17669f1bd"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d0d251c079ff78603708197f06385979d4e0d78e68b771b2214db95c432ba33d",
+      "sha256": "d0d251c079ff78603708197f06385979d4e0d78e68b771b2214db95c432ba33d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "4fc6a3f6aa69390d9d0abc0870b915449cd4c14805d11a6c87b0fa4992d3c0c2",
+      "sha256": "4fc6a3f6aa69390d9d0abc0870b915449cd4c14805d11a6c87b0fa4992d3c0c2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_BookstoreLogo_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "567ed9e3087830b359543f69ff65b909565febd4bf78e0705bfe1b26919cf591",
+      "sha256": "567ed9e3087830b359543f69ff65b909565febd4bf78e0705bfe1b26919cf591"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/materials/textures/aws_ChairB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/materials/textures/aws_ChairB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "9d24775f5648b46b31c4447fa931ea8705fcc436cbcff43ac1d8ea0eb21b75ec",
+      "sha256": "9d24775f5648b46b31c4447fa931ea8705fcc436cbcff43ac1d8ea0eb21b75ec"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3717de407e54ced82d29c6bb0a58163eab692230593656aa6cf16d682a7269f1",
+      "sha256": "3717de407e54ced82d29c6bb0a58163eab692230593656aa6cf16d682a7269f1"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "232400d6d482fb0e0c38ca441301a9a6c3fa99084a7c1a9b57a78c73778fc8fb",
+      "sha256": "232400d6d482fb0e0c38ca441301a9a6c3fa99084a7c1a9b57a78c73778fc8fb"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "a1246f6a60efa8311f74baaae7837888d4edf714576016340b5f1894f2ef094c",
+      "sha256": "a1246f6a60efa8311f74baaae7837888d4edf714576016340b5f1894f2ef094c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ChairB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d493875f30dc6833cb11c70cfdce6025a4afce0037c1766b84185d4c6d8247fe",
+      "sha256": "d493875f30dc6833cb11c70cfdce6025a4afce0037c1766b84185d4c6d8247fe"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/materials/textures/aws_ColumnA_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/materials/textures/aws_ColumnA_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68",
+      "sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/meshes/aws_ColumnA_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/meshes/aws_ColumnA_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d588ddc3f8b9a22c127e25a403561dafb38bfe006bd12aa968d0482a47a1eeb7",
+      "sha256": "d588ddc3f8b9a22c127e25a403561dafb38bfe006bd12aa968d0482a47a1eeb7"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/meshes/aws_ColumnA_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/meshes/aws_ColumnA_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "30fcd3d1e9d60ba7bfd8bc0b2fbdb219451ba7d139e0ab0b45953314ac9c83db",
+      "sha256": "30fcd3d1e9d60ba7bfd8bc0b2fbdb219451ba7d139e0ab0b45953314ac9c83db"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "11ad739c5842b3cfd53d2ae63f770e7241b0f59637f98022633e2860976a5aea",
+      "sha256": "11ad739c5842b3cfd53d2ae63f770e7241b0f59637f98022633e2860976a5aea"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnA_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d4fed74f8ec551a913a5cd6798b414404d37b8f65954e498e07ff5618bc82d79",
+      "sha256": "d4fed74f8ec551a913a5cd6798b414404d37b8f65954e498e07ff5618bc82d79"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/materials/textures/aws_ColumnB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/materials/textures/aws_ColumnB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68",
+      "sha256": "ce7a1bdb9c4091ac802021a20a21d44a8de75d3cc57475c82489819a45a14b68"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "c9f600d15aa3ccde85dde824895be8baf0afb0c1b8a9c19e103f9d55168d0afa",
+      "sha256": "c9f600d15aa3ccde85dde824895be8baf0afb0c1b8a9c19e103f9d55168d0afa"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "13df8c6fef07978e3c177baa1a6e4dfd7b6f964c8b50949c1b3920f9ef1bf526",
+      "sha256": "13df8c6fef07978e3c177baa1a6e4dfd7b6f964c8b50949c1b3920f9ef1bf526"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "e5f74c22d29513958e97160c911a839e7946984b7a1d397a62e505468230f8ec",
+      "sha256": "e5f74c22d29513958e97160c911a839e7946984b7a1d397a62e505468230f8ec"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ColumnB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "277eb7f2b7523f819db769330178f0fc4a59cf96c6cf8629ee4294666f993106",
+      "sha256": "277eb7f2b7523f819db769330178f0fc4a59cf96c6cf8629ee4294666f993106"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/materials/textures/aws_Computer_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/materials/textures/aws_Computer_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2a8435ba1484b51305b0f2edd986366e0034c95154d04a080ed42f7522accf9b",
+      "sha256": "2a8435ba1484b51305b0f2edd986366e0034c95154d04a080ed42f7522accf9b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "054d54332da5dd995d474c2441d2572dc35519b756981a92982c09b39ad03151",
+      "sha256": "054d54332da5dd995d474c2441d2572dc35519b756981a92982c09b39ad03151"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "6c355777edc75847c6179a2e5e6e0b39a61e7c0fdcb304c8b7f4984f7b7e1a30",
+      "sha256": "6c355777edc75847c6179a2e5e6e0b39a61e7c0fdcb304c8b7f4984f7b7e1a30"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "79c7c6d14f98338b77841f6052deecb0a9ab3d1bfbd8484372b046206ffd1d06",
+      "sha256": "79c7c6d14f98338b77841f6052deecb0a9ab3d1bfbd8484372b046206ffd1d06"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Computer_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "c4f1bbfdabb04cc304c7a9cf3aeb6207ba526400fa5c6c66cbf3bb15e195c57e",
+      "sha256": "c4f1bbfdabb04cc304c7a9cf3aeb6207ba526400fa5c6c66cbf3bb15e195c57e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/materials/textures/aws_DeskA_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/materials/textures/aws_DeskA_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "0ca5399200d86bbc7583723567558730243eb1483da59efa09cda2614e7ee3c0",
+      "sha256": "0ca5399200d86bbc7583723567558730243eb1483da59efa09cda2614e7ee3c0"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/materials/textures/aws_DeskA_02.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/materials/textures/aws_DeskA_02.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "7d7fa882cb870620c7f9dabae13f1bc6e8b77e60a44c30b583bf47eef0f7120e",
+      "sha256": "7d7fa882cb870620c7f9dabae13f1bc6e8b77e60a44c30b583bf47eef0f7120e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/materials/textures/aws_DeskA_03.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/materials/textures/aws_DeskA_03.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "913d1a25a6b5703cc6469b65588bbf933969e47a9a175b189af7450f728dc435",
+      "sha256": "913d1a25a6b5703cc6469b65588bbf933969e47a9a175b189af7450f728dc435"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2199a0f5275d3ba2d211f87d166ae00876fda57d03bcbbf9020fc7b3352399af",
+      "sha256": "2199a0f5275d3ba2d211f87d166ae00876fda57d03bcbbf9020fc7b3352399af"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1ac3b743354767d3d968faf0acdfdd960ba984c662eb0ed01169e9f55462ecdc",
+      "sha256": "1ac3b743354767d3d968faf0acdfdd960ba984c662eb0ed01169e9f55462ecdc"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "4ad7d856bac9ae1ae66d992cb02c782c1f183c7dd6d974086e4e78ead29c4b73",
+      "sha256": "4ad7d856bac9ae1ae66d992cb02c782c1f183c7dd6d974086e4e78ead29c4b73"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskA_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "fa689541077676e7d259d056d1420b92491afe77c0d14f01679a8b6e42f9c08b",
+      "sha256": "fa689541077676e7d259d056d1420b92491afe77c0d14f01679a8b6e42f9c08b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/materials/textures/aws_DeskB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/materials/textures/aws_DeskB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "f46ffe48dc70516023fb8331dad5334c0a95679aa842a7c705fd145d213bdc4d",
+      "sha256": "f46ffe48dc70516023fb8331dad5334c0a95679aa842a7c705fd145d213bdc4d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "8e57789a7a94e0864960639451853128a46eb9b14c2aa1a8c77d420e8bcab74d",
+      "sha256": "8e57789a7a94e0864960639451853128a46eb9b14c2aa1a8c77d420e8bcab74d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "38774ed4953735e12dfedcbc55f933c9dfdb9c1f1260d94bac45e6c118008579",
+      "sha256": "38774ed4953735e12dfedcbc55f933c9dfdb9c1f1260d94bac45e6c118008579"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "ffeb5782803da535b3cd2a98e1220aadda415f443bce2f220f74169bba225fba",
+      "sha256": "ffeb5782803da535b3cd2a98e1220aadda415f443bce2f220f74169bba225fba"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DeskB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "a8455f806e7de40f028f1e437ddc5db1975f81e59c127dd2f2c92e31eb2005a3",
+      "sha256": "a8455f806e7de40f028f1e437ddc5db1975f81e59c127dd2f2c92e31eb2005a3"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/materials/textures/aws_DoorB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/materials/textures/aws_DoorB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "16d7277c9b0570bc621f8de5243b3ff70bb3008bdfce936a6d3e83b8552a3876",
+      "sha256": "16d7277c9b0570bc621f8de5243b3ff70bb3008bdfce936a6d3e83b8552a3876"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2ce41c9744db89ed2487c04b31a72d2632b1a277050a459d70fbffc3873b4a81",
+      "sha256": "2ce41c9744db89ed2487c04b31a72d2632b1a277050a459d70fbffc3873b4a81"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "94454a612a9fa7bf36569d57c16bcc99daf3640b9dcfb5fc209539bf7b0044c7",
+      "sha256": "94454a612a9fa7bf36569d57c16bcc99daf3640b9dcfb5fc209539bf7b0044c7"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "96d8c073440a2f7f87900b6c693a6055b254af919ec2828b558042bf097b8e62",
+      "sha256": "96d8c073440a2f7f87900b6c693a6055b254af919ec2828b558042bf097b8e62"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_DoorB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "419cefe763ef9adf84414d485cdf9c83480a2600c3183d97a00e8360a77301b2",
+      "sha256": "419cefe763ef9adf84414d485cdf9c83480a2600c3183d97a00e8360a77301b2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/materials/textures/aws_Holder_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/materials/textures/aws_Holder_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "648b6136a10fd19b9ae4da4656f70539ce5f84437526ad75381ee62e15d77082",
+      "sha256": "648b6136a10fd19b9ae4da4656f70539ce5f84437526ad75381ee62e15d77082"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "0041738c4f2948bc74119346ff383b5fef670f5923d4a91cbef499f9128ed7ba",
+      "sha256": "0041738c4f2948bc74119346ff383b5fef670f5923d4a91cbef499f9128ed7ba"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "968432c4c30ef2f94ac266cf8e67a5da2ae6bd8428da8edfb7b9397aad563f75",
+      "sha256": "968432c4c30ef2f94ac266cf8e67a5da2ae6bd8428da8edfb7b9397aad563f75"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "901c6dc9eb62eec084d76ae84c1ed39e0e369b80196c119246c903c438520596",
+      "sha256": "901c6dc9eb62eec084d76ae84c1ed39e0e369b80196c119246c903c438520596"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Holder_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "7488fd58879d456b4926d4f55d29d353bde938eb38152fdc9818fbf845f66b38",
+      "sha256": "7488fd58879d456b4926d4f55d29d353bde938eb38152fdc9818fbf845f66b38"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/materials/textures/aws_Horologe_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/materials/textures/aws_Horologe_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "709b1ebcca4a71d4e4af3069ea4327a72d7465dc78766cb608e3b13e94e31a8f",
+      "sha256": "709b1ebcca4a71d4e4af3069ea4327a72d7465dc78766cb608e3b13e94e31a8f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "bf739194bebd88617dd522fb42634d5aeaee1a24929b4c672c5d75fd2eabf35c",
+      "sha256": "bf739194bebd88617dd522fb42634d5aeaee1a24929b4c672c5d75fd2eabf35c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "33af4a6a916c63a472ad9308274dff8dac45b6da59cc4d92336279922c2bad07",
+      "sha256": "33af4a6a916c63a472ad9308274dff8dac45b6da59cc4d92336279922c2bad07"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "acfd52f0f93e93de6265f70ec4d9cd1e2889abcd58362cb7226799e9cd758e2e",
+      "sha256": "acfd52f0f93e93de6265f70ec4d9cd1e2889abcd58362cb7226799e9cd758e2e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Horologe_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "e6c67c6a2d6c2b20674c717c82aaa6569a54ed212d969dc99de9e1f8ec2cbc6f",
+      "sha256": "e6c67c6a2d6c2b20674c717c82aaa6569a54ed212d969dc99de9e1f8ec2cbc6f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/materials/textures/aws_InfoDesk_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/materials/textures/aws_InfoDesk_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "320622e2a0bb18453cdd72a7e304c5a337339824c53cb3c663a1f85fdd46c603",
+      "sha256": "320622e2a0bb18453cdd72a7e304c5a337339824c53cb3c663a1f85fdd46c603"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "6863865c4be53e36c153d453186b49f5ce4cc7c3a6278f9d5c05c4b28c456578",
+      "sha256": "6863865c4be53e36c153d453186b49f5ce4cc7c3a6278f9d5c05c4b28c456578"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "74364e8632b3bf771d82e15b73592f21601f6a5bf1700aeb218466b7b2f4dc42",
+      "sha256": "74364e8632b3bf771d82e15b73592f21601f6a5bf1700aeb218466b7b2f4dc42"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "8bb55b0b14b51da4603cf24c4bb64a407d7efbe6ebb0f2d43da06b0c3171e614",
+      "sha256": "8bb55b0b14b51da4603cf24c4bb64a407d7efbe6ebb0f2d43da06b0c3171e614"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_InfoDesk_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "6ea8cf6730897c148aa16761626a7231df000101ae2513c5523486f9a06ec691",
+      "sha256": "6ea8cf6730897c148aa16761626a7231df000101ae2513c5523486f9a06ec691"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/materials/textures/aws_LightA_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/materials/textures/aws_LightA_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "807b24535c35d2153894ae7e0eb7d96a92928c9f30c4dd00abf5460c246c6e30",
+      "sha256": "807b24535c35d2153894ae7e0eb7d96a92928c9f30c4dd00abf5460c246c6e30"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1d3c280384000155c214d407a694f36249c513cfecf7fc30830c4c8a83a58f8e",
+      "sha256": "1d3c280384000155c214d407a694f36249c513cfecf7fc30830c4c8a83a58f8e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "26b81c86cd69e00459e788d2461badfe774f2747445b6ce186161bb827ba6b71",
+      "sha256": "26b81c86cd69e00459e788d2461badfe774f2747445b6ce186161bb827ba6b71"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "e9bc9f4eb6322dded450429f801a40f1bee917e62965582f4f70f3ca2fc4ebb9",
+      "sha256": "e9bc9f4eb6322dded450429f801a40f1bee917e62965582f4f70f3ca2fc4ebb9"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_LightA_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "fa8dd183ebf0807a281f2afb8b4864046b0093a61e52d54867b6ba66ee94e44e",
+      "sha256": "fa8dd183ebf0807a281f2afb8b4864046b0093a61e52d54867b6ba66ee94e44e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/materials/textures/aws_MagicCube_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/materials/textures/aws_MagicCube_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "801f296492c2a4c33242c5bedbfa0eaf7932872ee8199d9f7faf4a9ca99fd612",
+      "sha256": "801f296492c2a4c33242c5bedbfa0eaf7932872ee8199d9f7faf4a9ca99fd612"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2152e8967919267ce1b6f03d7bce23fb796be0e873001e90d1752f58e9595d58",
+      "sha256": "2152e8967919267ce1b6f03d7bce23fb796be0e873001e90d1752f58e9595d58"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "20937460a48149d6ff96239704f1fb34c0277f3f509b465c7834a27596034771",
+      "sha256": "20937460a48149d6ff96239704f1fb34c0277f3f509b465c7834a27596034771"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "0382b86d7ba648af6d7a967521db5fdd3ce8acdef70d35cdab31729c25216363",
+      "sha256": "0382b86d7ba648af6d7a967521db5fdd3ce8acdef70d35cdab31729c25216363"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_MagicCube_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "43a18ffb4dc131dbdc4c7c43c3145d2df9f62da18595add70c946659a8156282",
+      "sha256": "43a18ffb4dc131dbdc4c7c43c3145d2df9f62da18595add70c946659a8156282"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/materials/textures/aws_RetailShopCeiling_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/materials/textures/aws_RetailShopCeiling_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "0100087b0f2f560111cf2f509dd68900bcc8073de2b3c70348dc90e3bbe68426",
+      "sha256": "0100087b0f2f560111cf2f509dd68900bcc8073de2b3c70348dc90e3bbe68426"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "80a98b69c97d98715060afe7fe112621109c86aa020b8e6c11c0f382246cce63",
+      "sha256": "80a98b69c97d98715060afe7fe112621109c86aa020b8e6c11c0f382246cce63"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "26c970ca61b0f36df47347dba28e82272cbe64a78d7dbc3f1f5d74ca458a81ca",
+      "sha256": "26c970ca61b0f36df47347dba28e82272cbe64a78d7dbc3f1f5d74ca458a81ca"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "3c9dc7fff1bc036b929febbd07070b69492f3387c6a420bf5f10a37eda965975",
+      "sha256": "3c9dc7fff1bc036b929febbd07070b69492f3387c6a420bf5f10a37eda965975"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopCeiling_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "f937d9c4cd3fd27e3fc2cf08c169bc7ca62f4ae7d5c3db0a97e402f6bd73c274",
+      "sha256": "f937d9c4cd3fd27e3fc2cf08c169bc7ca62f4ae7d5c3db0a97e402f6bd73c274"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/materials/textures/aws_RetailShopFloor_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/materials/textures/aws_RetailShopFloor_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "943cac901efdb091ddfb35028ceed2f4e71759ec76f699e11ba448cc1729ac92",
+      "sha256": "943cac901efdb091ddfb35028ceed2f4e71759ec76f699e11ba448cc1729ac92"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "e1b886174620819196e9954db8c8c69e2d65e34e719bd13b4a8f2d5ef3cbb1a2",
+      "sha256": "e1b886174620819196e9954db8c8c69e2d65e34e719bd13b4a8f2d5ef3cbb1a2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "b83ac5540117cb278bc4db082e2c3dea4ac8d9fcd0c0d0b283e076ac2eb15b1c",
+      "sha256": "b83ac5540117cb278bc4db082e2c3dea4ac8d9fcd0c0d0b283e076ac2eb15b1c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "69c38bf5010770e7399f6a103d423e14188fca297d98b19c28242d364aae9a5c",
+      "sha256": "69c38bf5010770e7399f6a103d423e14188fca297d98b19c28242d364aae9a5c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopFloor_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2c900bc605eec800ee63da1913633cddca680d1655637c8d58b22b28e0acc1f2",
+      "sha256": "2c900bc605eec800ee63da1913633cddca680d1655637c8d58b22b28e0acc1f2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/materials/textures/aws_RetailShopWall_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/materials/textures/aws_RetailShopWall_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d0cc6dd4eea907af5c3cfcd498e2dc252bd0d1edc3783dbab85fe8f2fa5c59df",
+      "sha256": "d0cc6dd4eea907af5c3cfcd498e2dc252bd0d1edc3783dbab85fe8f2fa5c59df"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "7bab2fa9128fbe430f026348dd3e39be059ca33bcb5494b1c496b01a7a3298f4",
+      "sha256": "7bab2fa9128fbe430f026348dd3e39be059ca33bcb5494b1c496b01a7a3298f4"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "4ac4b6bb2ee064006d80cf0548f0c3cb61b15f270b51e7ce8b576de2b4031979",
+      "sha256": "4ac4b6bb2ee064006d80cf0548f0c3cb61b15f270b51e7ce8b576de2b4031979"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "c2e2a872d897e3dd1a895a41d2de69db96ba2ccbc0cfba0ffc96efda7ebb2c16",
+      "sha256": "c2e2a872d897e3dd1a895a41d2de69db96ba2ccbc0cfba0ffc96efda7ebb2c16"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_RetailShopWall_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "a99a9e8152f351e7cad75b1a12bad853bb23aaffa83b71035c2f1bec7e51b563",
+      "sha256": "a99a9e8152f351e7cad75b1a12bad853bb23aaffa83b71035c2f1bec7e51b563"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/materials/textures/aws_SecurityCamera_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/materials/textures/aws_SecurityCamera_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d2852509c00eb15c0e9d47b3320ff14547d4bbc3756f635f70a0e800013fa632",
+      "sha256": "d2852509c00eb15c0e9d47b3320ff14547d4bbc3756f635f70a0e800013fa632"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "b1c1eab4ecd1c41824ef6b95224f5227bf2e30d73d04e2d7c271912dc143a900",
+      "sha256": "b1c1eab4ecd1c41824ef6b95224f5227bf2e30d73d04e2d7c271912dc143a900"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "56a226314816db6159501d95cf02ed951649a40274e7360e72df420003b47b61",
+      "sha256": "56a226314816db6159501d95cf02ed951649a40274e7360e72df420003b47b61"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "6b4e031e173868f284d8353c0f28e5c4f15e32d31efc61a6a9e6b9d57230f9ed",
+      "sha256": "6b4e031e173868f284d8353c0f28e5c4f15e32d31efc61a6a9e6b9d57230f9ed"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SecurityCamera_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "75819b5ce9ed7f9f41087d8b7c373cfde79e4ee7fd7f12b73f21ab34f9865506",
+      "sha256": "75819b5ce9ed7f9f41087d8b7c373cfde79e4ee7fd7f12b73f21ab34f9865506"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/materials/textures/aws_ShopWindow_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/materials/textures/aws_ShopWindow_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "584df862a2131a6fa7fe55826cf46d8010dfb6a9b36b894cee3cca5f109cd15a",
+      "sha256": "584df862a2131a6fa7fe55826cf46d8010dfb6a9b36b894cee3cca5f109cd15a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "c8ac71f9746fb7d8d1273eca2b51196f1a606cb4e03b6f2c3f24347d02ff2e29",
+      "sha256": "c8ac71f9746fb7d8d1273eca2b51196f1a606cb4e03b6f2c3f24347d02ff2e29"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "79516177abfaf3331cc7451d57034839664b0ae08912b3f6a5bd9b40512ee0ea",
+      "sha256": "79516177abfaf3331cc7451d57034839664b0ae08912b3f6a5bd9b40512ee0ea"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "4f4338cc698da51962c3732194bd7d6308de55e40faf22020031eb54579d9d40",
+      "sha256": "4f4338cc698da51962c3732194bd7d6308de55e40faf22020031eb54579d9d40"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_ShopWindow_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "dc24dd928230c1e62c51ddba15672814f7884f8617eed40fbd1954fe524bf1d4",
+      "sha256": "dc24dd928230c1e62c51ddba15672814f7884f8617eed40fbd1954fe524bf1d4"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/materials/textures/aws_SmartSpeakerSmall_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/materials/textures/aws_SmartSpeakerSmall_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "68304f5fd4ce7f1c7f4b2c12e9748c3118dc126a1cb1fb680cb32647c7303f05",
+      "sha256": "68304f5fd4ce7f1c7f4b2c12e9748c3118dc126a1cb1fb680cb32647c7303f05"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/meshes/aws_SmartSpeakerSmall_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/meshes/aws_SmartSpeakerSmall_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "d48ae9e2754ac81f9a0a8f47b7ec8c218e82f5ac32dc1817d22a7bfbff559cbe",
+      "sha256": "d48ae9e2754ac81f9a0a8f47b7ec8c218e82f5ac32dc1817d22a7bfbff559cbe"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/meshes/aws_SmartSpeakerSmall_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/meshes/aws_SmartSpeakerSmall_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "7ee7f794086b38d5ccc9632b289737aee8eee338ec020f6e51fb2d20b220e333",
+      "sha256": "7ee7f794086b38d5ccc9632b289737aee8eee338ec020f6e51fb2d20b220e333"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2439c623e5c54a407e53379ffa668586e5ff8a66a29963a70879829d1bb7aa96",
+      "sha256": "2439c623e5c54a407e53379ffa668586e5ff8a66a29963a70879829d1bb7aa96"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerSmall_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "9cd668b26f73a6374c4aeda8ce0998993c7d72547ebfc9df1f5281e7776de74b",
+      "sha256": "9cd668b26f73a6374c4aeda8ce0998993c7d72547ebfc9df1f5281e7776de74b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/materials/textures/aws_SmartSpeakerTall_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/materials/textures/aws_SmartSpeakerTall_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "397a5ce4c30bb1c5d7694b0953340507319403dd15ca040d8ef8473f6905fae2",
+      "sha256": "397a5ce4c30bb1c5d7694b0953340507319403dd15ca040d8ef8473f6905fae2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/meshes/aws_SmartSpeakerTall_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/meshes/aws_SmartSpeakerTall_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "08a4806abc1bc80d03e754b4b39806ed01e28fdca53832d98e6628387fbcb0f3",
+      "sha256": "08a4806abc1bc80d03e754b4b39806ed01e28fdca53832d98e6628387fbcb0f3"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/meshes/aws_SmartSpeakerTall_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/meshes/aws_SmartSpeakerTall_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "55b1618a2bd578dc7aa19c3eb5ff365bce95201da8f75c189082b36c4e7ee558",
+      "sha256": "55b1618a2bd578dc7aa19c3eb5ff365bce95201da8f75c189082b36c4e7ee558"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2fa5aeb8cc9c2cf84ab1dd3e7cddfb6864ec1369f6ea8dfb244226052b2f1e67",
+      "sha256": "2fa5aeb8cc9c2cf84ab1dd3e7cddfb6864ec1369f6ea8dfb244226052b2f1e67"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_SmartSpeakerTall_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "6f12edc9e18b7fba320c334bba5bf6200d21eac10acb12891ae1e2cf910f6e4e",
+      "sha256": "6f12edc9e18b7fba320c334bba5bf6200d21eac10acb12891ae1e2cf910f6e4e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/materials/textures/aws_SpotlightDiffuse_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/materials/textures/aws_SpotlightDiffuse_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "5389b4b1dc44299e5678f4d1cd09e8320748353082f0ffa6a2965eef076eac01",
+      "sha256": "5389b4b1dc44299e5678f4d1cd09e8320748353082f0ffa6a2965eef076eac01"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/meshes/aws_spotlight_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/meshes/aws_spotlight_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "a957e19483d90464ec185e715d24c66ecf962f390fc39b4e0db9f32cadecc961",
+      "sha256": "a957e19483d90464ec185e715d24c66ecf962f390fc39b4e0db9f32cadecc961"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/meshes/aws_spotlight_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/meshes/aws_spotlight_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "11fd4d00dfcf084962dd01b17eff8007a8a9910ed3291db75565b428c868335c",
+      "sha256": "11fd4d00dfcf084962dd01b17eff8007a8a9910ed3291db75565b428c868335c"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "45c04927b48eac21d857a12ce9732d98f4b9fe082d1ebede3fbf2edede38694e",
+      "sha256": "45c04927b48eac21d857a12ce9732d98f4b9fe082d1ebede3fbf2edede38694e"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Spotlight_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2d7e4fd99f23f0c90aff4e1280d16893781e8ce5f154bd94a50a4ef353cc3e6a",
+      "sha256": "2d7e4fd99f23f0c90aff4e1280d16893781e8ce5f154bd94a50a4ef353cc3e6a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/materials/textures/aws_TabletB_01.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/materials/textures/aws_TabletB_01.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "8c12b6ba01289e936052846fbffd15f0d82bf67439fb1d1a65507928c3a9001f",
+      "sha256": "8c12b6ba01289e936052846fbffd15f0d82bf67439fb1d1a65507928c3a9001f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "40e1efd33ff167a17e112d2286c0094f4162b55198986ad52eac82721c89c04a",
+      "sha256": "40e1efd33ff167a17e112d2286c0094f4162b55198986ad52eac82721c89c04a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "214fd04fa85cabc2f4ea4b820ef0b2029b9eb80e6ffd7fae43dfcef60f6b7c0a",
+      "sha256": "214fd04fa85cabc2f4ea4b820ef0b2029b9eb80e6ffd7fae43dfcef60f6b7c0a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "fce6724d9f766dddc308425529c6e2ec1f595a9b1f268bb11ddd1f8dfaa51ed6",
+      "sha256": "fce6724d9f766dddc308425529c6e2ec1f595a9b1f268bb11ddd1f8dfaa51ed6"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_TabletB_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "b179b66bcbbbdfc25dc114c2702514ebece1f4b61e5726bf57c9cb8b1f589a7f",
+      "sha256": "b179b66bcbbbdfc25dc114c2702514ebece1f4b61e5726bf57c9cb8b1f589a7f"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/materials/textures/aws_Tablet_01_nologo.png",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/materials/textures/aws_Tablet_01_nologo.png",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "54f36b9bd982b7887fb351a40ce78cdfac7186e42baf04abea71c8ed06efa17a",
+      "sha256": "54f36b9bd982b7887fb351a40ce78cdfac7186e42baf04abea71c8ed06efa17a"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_collision.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_collision.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "02f6b5210a5cfa6c0c418c80a32b0b8c80089af6c2debf6b523b7acc12621cd2",
+      "sha256": "02f6b5210a5cfa6c0c418c80a32b0b8c80089af6c2debf6b523b7acc12621cd2"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_visual.DAE",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_visual.DAE",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "7093aadbce8f37c56335e469a5a67b3fbe2cd9da2c3d28e586db5a1aef3df46b",
+      "sha256": "7093aadbce8f37c56335e469a5a67b3fbe2cd9da2c3d28e586db5a1aef3df46b"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/model.config",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/model.config",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "1713a47bcc5ad6db80862657c013223d3a37f34ed0f0d0bb6e1278060afb003d",
+      "sha256": "1713a47bcc5ad6db80862657c013223d3a37f34ed0f0d0bb6e1278060afb003d"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/model.sdf",
+      "path": "frozen/worlds/bookstore/models/aws_robomaker_retail_Tablet_01/model.sdf",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "f5dd70c947da8f335a4abaaccf0f7bdfab0857c06e8752c08978cb556f4f61c0",
+      "sha256": "f5dd70c947da8f335a4abaaccf0f7bdfab0857c06e8752c08978cb556f4f61c0"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "runs/v5_joint/frozen/worlds/corridor/corridor.world",
+      "path": "frozen/worlds/corridor/corridor.world",
+      "kind": "v5_local_snapshot",
+      "source_sha256": "2b52a0ad88202c2f2b72f39a9101340ae9b9443c4245356c7a2c6ea11a5c07de",
+      "sha256": "2b52a0ad88202c2f2b72f39a9101340ae9b9443c4245356c7a2c6ea11a5c07de"
+    },
+    {
+      "repository": "TOT-tu/tag_ch3_ws",
+      "commit": "6b78830008a5c96fd0c0cc493f30f1820b2cd6e8",
+      "source": "src/tag_ch3_benchmark/src/command_source.cpp",
+      "path": "frozen/benchmark/src/command_source.cpp",
+      "kind": "git",
+      "sha256": "64b0e766b4473b7317074c11488366eb6712c58d71cb13a58ab3f387ab635ea7",
+      "source_sha256": "64b0e766b4473b7317074c11488366eb6712c58d71cb13a58ab3f387ab635ea7"
+    },
+    {
+      "repository": "local Docker image",
+      "commit": null,
+      "image": "sha256:8a4fb7bc31bc7ea81893e34e5d979acd02bf8f220ed95f17c56500242c2a1e59",
+      "source": "/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/gz_bridge.yaml",
+      "path": "frozen/image/gz_bridge.yaml",
+      "kind": "image",
+      "source_sha256": "1ad50a0564f5808228fdafc750a8f4f01473ed4b12b8bf411fd3654a960831f3",
+      "sha256": "1ad50a0564f5808228fdafc750a8f4f01473ed4b12b8bf411fd3654a960831f3"
+    },
+    {
+      "repository": "local Docker image",
+      "commit": null,
+      "image": "sha256:8a4fb7bc31bc7ea81893e34e5d979acd02bf8f220ed95f17c56500242c2a1e59",
+      "source": "/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/slam_toolbox_mapping.yaml",
+      "path": "frozen/image/slam_toolbox_mapping.yaml",
+      "kind": "image",
+      "source_sha256": "b320222ecf1dcb3dd8f934121363571d86a823850e103b2c1741b777ad5b0370",
+      "sha256": "b320222ecf1dcb3dd8f934121363571d86a823850e103b2c1741b777ad5b0370"
+    }
+  ]
+}

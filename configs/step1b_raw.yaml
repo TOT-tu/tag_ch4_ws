@@ -1,0 +1,7 @@
+probe:
+  - [400005, corridor, C2, 400001]
+  - [400006, bookstore, VIEW, 400002]
+batch:
+  - [401001, corridor, C0, 401001]
+  - [401002, corridor, C1, 401002]
+  - [401003, bookstore, S0, 401003]
