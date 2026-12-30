@@ -1,0 +1,100 @@
+diff -ru src/tag_ch4_dynamic_filter/include/tag_ch4_dynamic_filter/core.hpp .tmp/step2ar/legacy/include/tag_ch4_dynamic_filter/core.hpp
+--- src/tag_ch4_dynamic_filter/include/tag_ch4_dynamic_filter/core.hpp	2026-12-30 21:25:18.568251920 +0800
++++ .tmp/step2ar/legacy/include/tag_ch4_dynamic_filter/core.hpp	2026-12-30 21:46:58.744115273 +0800
+@@ -8,7 +8,7 @@
+ enum class Mode {Ray, KF, Full, NoMotion, NoRecovery, NoMemory};
+ inline const std::string names[]={"naive_ray","cluster_kf","ours","ours_no_motion","ours_no_recovery","ours_no_stop_memory"};
+ Mode parse(const std::string &);
+-struct Output {Scan scan; bool fallback=false;};
++struct Output {Scan scan; bool fallback=false; std::string trace;};
+ class Filter {
+   struct State;
+   std::unique_ptr<State> s;
+diff -ru src/tag_ch4_dynamic_filter/src/core.cpp .tmp/step2ar/legacy/src/core.cpp
+--- src/tag_ch4_dynamic_filter/src/core.cpp	2026-12-30 21:28:35.294702084 +0800
++++ .tmp/step2ar/legacy/src/core.cpp	2026-12-30 21:46:58.766115662 +0800
+@@ -23,7 +23,7 @@
+   P anchor, prediction;
+   int moving=0;
+   double expires=-1;
+-  bool used=false;
++  bool used=false; int onset=0;
+   explicit Track(P p):anchor(p),prediction(p) {
+     cv::setIdentity(k.measurementMatrix);
+     cv::setIdentity(k.measurementNoiseCov,cv::Scalar(.0016));
+@@ -68,6 +68,7 @@
+   int key(cv::Point p) const {
+     return p.inside({0,0,side,side}) ? p.y*side+p.x : -1;
+   }
++  int reason=0,cut=0;
+   bool motion(P p,double t) {
+     double best=.18;
+     Track *match=nullptr;
+@@ -75,7 +76,16 @@
+       double d=cv::norm(p-tr.prediction);
+       if(d<best){best=d;match=&tr;}
+     }
+-    if(match) return match->update(p,t,mode);
++    if(match) {
++      bool active=match->update(p,t,mode);
++      if(active) {
++        if(match->moving>=3 && cv::norm(p-match->anchor)>=.10) {
++          match->onset=cut;
++          reason=2+cut;
++        } else reason=6+match->onset;
++      }
++      return active;
++    }
+     tracks.emplace_back(p);
+     tracks.back().used=true;
+     return false;
+@@ -93,7 +103,7 @@
+   for(auto &tr:a.tracks) tr.predict(t-a.last);
+   a.last=t;
+   unsigned f=++a.frame;
+-  Output out{in};
++  Output out{in,false,std::string(in.ranges.size(),'0')};
+   auto cell=a.pixel(base);
+   if(a.key(cell)<0){out.fallback=true;return out;}
+   const bool ray=a.mode==Mode::Ray, kf=a.mode==Mode::KF;
+@@ -143,6 +153,12 @@
+     }
+     double width=cv::norm(hi-lo);
+     bool compact=h-l>=3 && width>=.12 && width<=.75;
++    auto edge=[&](int j,int k){
++      if(k<0||k>=int(in.ranges.size())||!std::isfinite(in.ranges[k]))return 0;
++      float diff=in.ranges[k]-in.ranges[j];
++      return diff>.12?1:diff<-.12?2:0;
++    };
++    a.cut=edge(beams[l].i,beams[l].i-1)|edge(beams[h-1].i,beams[h-1].i+1);
+     bool moving=!ray && a.mode!=Mode::NoMotion && (kf?h-l>=3:compact)
+         && a.motion(center*(1.f/(h-l)),t);
+     bool group=compact && votes*2>=int(h-l);
+@@ -159,7 +175,7 @@
+         }
+         remove|=ray?b.prior_free:group && (a.mode==Mode::NoRecovery || z.occupied<10);
+       }
+-      if(remove){out.scan.ranges[b.i]=std::numeric_limits<float>::quiet_NaN();dropped++;}
++      if(remove){out.trace[b.i]=char(48+(moving?a.reason:1));out.scan.ranges[b.i]=std::numeric_limits<float>::quiet_NaN();dropped++;}
+     }
+   }
+   auto &tr=a.tracks;
+diff -ru src/tag_ch4_dynamic_filter/src/replay.cpp .tmp/step2ar/legacy/src/replay.cpp
+--- src/tag_ch4_dynamic_filter/src/replay.cpp	2026-12-30 21:27:13.918933515 +0800
++++ .tmp/step2ar/legacy/src/replay.cpp	2026-12-30 21:46:58.766115662 +0800
+@@ -134,6 +134,7 @@
+     tf[v.at("tf_ns").get<Ns>()]={p[0],p[1],p[2]};
+   });
+   check(fs::create_directory(out),"output already exists");
++  std::ofstream trace(out/"trace.csv");
+   std::ofstream frames(out/"frames.csv"),masks(out/"beams.csv");
+   frames<<"stamp,method,us,fallback,dynamic,moving,dwell,static,removed_dyn,removed_mov,removed_dwell,removed_static,unknown,removed_unknown,invalid\n";
+   masks<<"stamp,label";
+@@ -161,6 +162,7 @@
+       auto start=std::chrono::steady_clock::now();
+       auto result=filters[j]->process(s,pose);
+       double us=std::chrono::duration<double,std::micro>(std::chrono::steady_clock::now()-start).count();
++      if(j==2)trace<<t<<','<<result.trace<<'\n';
+       int n[11]={};
+       for(size_t i=0;i<tags.size();i++){
+         bool drop=std::isfinite(s.ranges[i])&&std::isnan(result.scan.ranges[i]);

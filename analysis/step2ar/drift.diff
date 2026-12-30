@@ -1,0 +1,90 @@
+diff -ru .tmp/step2ar/legacy/include/tag_ch4_dynamic_filter/core.hpp .tmp/step2ar/drift/include/tag_ch4_dynamic_filter/core.hpp
+--- .tmp/step2ar/legacy/include/tag_ch4_dynamic_filter/core.hpp	2026-12-30 21:46:58.744115273 +0800
++++ .tmp/step2ar/drift/include/tag_ch4_dynamic_filter/core.hpp	2026-12-30 21:50:21.275286449 +0800
+@@ -8,7 +8,8 @@
+ enum class Mode {Ray, KF, Full, NoMotion, NoRecovery, NoMemory};
+ inline const std::string names[]={"naive_ray","cluster_kf","ours","ours_no_motion","ours_no_recovery","ours_no_stop_memory"};
+ Mode parse(const std::string &);
+-struct Output {Scan scan; bool fallback=false; std::string trace;};
++struct Sample {int track,first,last,reason;float x,y;};
++struct Output {Scan scan; bool fallback=false; std::string trace;std::vector<Sample> samples;};
+ class Filter {
+   struct State;
+   std::unique_ptr<State> s;
+diff -ru .tmp/step2ar/legacy/src/core.cpp .tmp/step2ar/drift/src/core.cpp
+--- .tmp/step2ar/legacy/src/core.cpp	2026-12-30 21:46:58.766115662 +0800
++++ .tmp/step2ar/drift/src/core.cpp	2026-12-30 21:50:21.278286490 +0800
+@@ -23,7 +23,7 @@
+   P anchor, prediction;
+   int moving=0;
+   double expires=-1;
+-  bool used=false; int onset=0;
++  bool used=false; int onset=0,id=0;
+   explicit Track(P p):anchor(p),prediction(p) {
+     cv::setIdentity(k.measurementMatrix);
+     cv::setIdentity(k.measurementNoiseCov,cv::Scalar(.0016));
+@@ -68,7 +68,7 @@
+   int key(cv::Point p) const {
+     return p.inside({0,0,side,side}) ? p.y*side+p.x : -1;
+   }
+-  int reason=0,cut=0;
++  int reason=0,cut=0,next=0,current=0;
+   bool motion(P p,double t) {
+     double best=.18;
+     Track *match=nullptr;
+@@ -76,7 +76,7 @@
+       double d=cv::norm(p-tr.prediction);
+       if(d<best){best=d;match=&tr;}
+     }
+-    if(match) {
++    if(match) { current=match->id;
+       bool active=match->update(p,t,mode);
+       if(active) {
+         if(match->moving>=3 && cv::norm(p-match->anchor)>=.10) {
+@@ -87,7 +87,7 @@
+       return active;
+     }
+     tracks.emplace_back(p);
+-    tracks.back().used=true;
++    tracks.back().used=true;current=tracks.back().id=++next;
+     return false;
+   }
+ };
+@@ -161,6 +161,7 @@
+     a.cut=edge(beams[l].i,beams[l].i-1)|edge(beams[h-1].i,beams[h-1].i+1);
+     bool moving=!ray && a.mode!=Mode::NoMotion && (kf?h-l>=3:compact)
+         && a.motion(center*(1.f/(h-l)),t);
++    if(a.mode==Mode::Full && compact)out.samples.push_back({a.current,beams[l].i,beams[h-1].i,moving?a.reason:0,center.x/(h-l),center.y/(h-l)});
+     bool group=compact && votes*2>=int(h-l);
+     for(size_t j=l;j<h;j++) {
+       const auto &b=beams[j];
+diff -ru .tmp/step2ar/legacy/src/replay.cpp .tmp/step2ar/drift/src/replay.cpp
+--- .tmp/step2ar/legacy/src/replay.cpp	2026-12-30 21:46:58.766115662 +0800
++++ .tmp/step2ar/drift/src/replay.cpp	2026-12-30 21:50:21.299286782 +0800
+@@ -134,6 +134,7 @@
+     tf[v.at("tf_ns").get<Ns>()]={p[0],p[1],p[2]};
+   });
+   check(fs::create_directory(out),"output already exists");
++  std::ofstream drift(out/"tracks.csv");
+   std::ofstream trace(out/"trace.csv");
+   std::ofstream frames(out/"frames.csv"),masks(out/"beams.csv");
+   frames<<"stamp,method,us,fallback,dynamic,moving,dwell,static,removed_dyn,removed_mov,removed_dwell,removed_static,unknown,removed_unknown,invalid\n";
+@@ -163,6 +164,18 @@
+       auto result=filters[j]->process(s,pose);
+       double us=std::chrono::duration<double,std::micro>(std::chrono::steady_clock::now()-start).count();
+       if(j==2)trace<<t<<','<<result.trace<<'\n';
++      if(j==2){
++        Pose world;
++        check(at(truth.robot,t,60000000,world),"world");
++        for(auto v:result.samples){
++          int st=0;
++          for(int i=v.first;i<=v.last;i++)st+=tags[i]=='S';
++          auto d=world.yaw-pose.yaw;
++          double x=v.x-pose.x,y=v.y-pose.y;
++          drift<<t<<','<<v.track<<','<<v.reason<<','<<st<<','<<v.last-v.first+1<<','
++               <<world.x+cos(d)*x-sin(d)*y<<','<<world.y+sin(d)*x+cos(d)*y<<'\n';
++        }
++      }
+       int n[11]={};
+       for(size_t i=0;i<tags.size();i++){
+         bool drop=std::isfinite(s.ranges[i])&&std::isnan(result.scan.ranges[i]);
