@@ -1,0 +1,13 @@
+probe:
+  - [420001, bookstore, S0, 401003, ours, true]
+  - [420002, corridor, C0, 401001, ours, true]
+  - [420003, bookstore, S0, 401003, raw, false]
+batch:
+  - [421001, bookstore, S0, 401003, cluster_kf, true]
+  - [421002, bookstore, S0, 401003, ours, true]
+  - [421003, corridor, C0, 401001, raw, true]
+  - [421004, corridor, C0, 401001, ours, true]
+  - [421005, bookstore, S0, 401003, raw, false]
+  - [421006, bookstore, S0, 401003, ours, false]
+  - [421007, corridor, C0, 401001, raw, false]
+  - [421008, corridor, C0, 401001, ours, false]

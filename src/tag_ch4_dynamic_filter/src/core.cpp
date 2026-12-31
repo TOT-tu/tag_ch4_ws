@@ -109,7 +109,11 @@ Filter::~Filter()=default;
 
 Output Filter::process(const Scan &in,Pose pose) {
   const double t=in.header.stamp.sec+1e-9*in.header.stamp.nanosec;
-  if(s->last>=0 && (t<=s->last || t-s->last>.25)) s=std::make_unique<State>(s->mode);
+  if(s->last>=0 && t<=s->last) s=std::make_unique<State>(s->mode);
+  else if(s->last>=0 && t-s->last>.25) {
+    s->tracks.clear();
+    s->frame+=2;  // Break streaks without losing previously verified free cells.
+  }
   auto &a=*s;
   P base(pose.x,pose.y);
   if(!a.frame) a.origin=base-P(32,32);
