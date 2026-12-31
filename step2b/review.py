@@ -42,9 +42,9 @@ def static_scan(folder,scene,world,trans):
     return dict(static_grid_gap_m=min(gaps)-.05/np.sqrt(2) if gaps else None,
                 unsupported_world_pixels=len(loss),missing_cells=loss.tolist())
 
-def review(f):
-    e=f/'episode'
-    r=read(f/'receipt.json')
+def review(f, source=None, receipt='receipt.json'):
+    e=(source or f)/'episode'
+    r=read(f/receipt)
     scene=r['request']['scene']
     tr=rows(e/'truth.jsonl')
     t=np.array([i[0]/1e9 for i in tr])
@@ -82,7 +82,7 @@ def review(f):
     t=np.array([x['source_timestamp'] for x in rows(e/'command_source.log') if x['source']=='controller_server'])
     dt=np.diff(t)/1e6
     u=dt[(dt>0)&(dt<=160)]
-    out['control']=[len(dt),len(u),*np.percentile(u,[50,95,99]),1000/u.mean()]
+    out['control']=[len(dt),len(u),*np.percentile(u,[50,95,99]),1000/u.mean()] if len(u) else [len(dt),0,None,None,None,None]
     for k in ['reason','endpoint','roi','explore_distance_m','explore_time_s','first_return','total_time_s','task_wall_s']:
         out[k]=r.get(k)
     return out

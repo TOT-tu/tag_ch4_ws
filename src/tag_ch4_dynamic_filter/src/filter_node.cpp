@@ -42,7 +42,8 @@ public:
           for(size_t i=0;i<scan->ranges.size();++i)
             removed+=std::isfinite(scan->ranges[i]) && std::isnan(result.scan.ranges[i]);
           pub->publish(result.scan);
-        } catch(const tf2::TransformException &) {
+        } catch(const tf2::TransformException &ex) {
+          if (ready) RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 5000, "Scan TF fallback: %s", ex.what());
           ++(ready?post:bootstrap);
           pub->publish(*scan);
         }

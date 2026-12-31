@@ -72,7 +72,7 @@ def main():
     node.create_subscription(LaserScan,'/scan',scan,qos_profile_sensor_data)
     for k,t in [('map','/map'),('global','/global_costmap/costmap'),('local','/local_costmap/costmap')]:
         node.create_subscription(OccupancyGrid,t,grid(k),QoSProfile(depth=3,durability=DurabilityPolicy.TRANSIENT_LOCAL))
-    if json.loads((E/'request.json').read_text())['strategy']!='raw':
+    if json.loads((E/'request.json').read_text())['strategy'] in ('cluster_kf','ours'):
         def filtered(msg):
             log('filtered', [stamp(msg),base64.b64encode(msg.ranges.tobytes()).decode()])
         files['filtered']=(E/'filtered.jsonl').open('x',buffering=1)

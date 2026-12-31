@@ -13,8 +13,10 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 CONFIG=read(D/'methods.json')
 METHODS=CONFIG['methods']
 def limits(r):return CONFIG['scenes'][r['scene']]
+FILTERS=('cluster_kf','ours')
+BATCHES=('3A','3B','3C','3A_R3')
 def plan(mode):
-    return yaml.safe_load((ROOT/'configs/step2b/plan.yaml').read_text())[mode]
+    return yaml.safe_load((ROOT/'configs/step3/plan.yaml').read_text())[mode]
 def request(mode,row,k):
     n,s,start,seed,strategy,dynamic=row
     require(0<=k<=3 and row in plan(mode),'IDENTITY')
@@ -23,7 +25,7 @@ def request(mode,row,k):
         seed=seed,controller='M3',status=mode,slot=n,run_id=number,episode_id=f'CH4_{number}',
         strategy=strategy,dynamic=dynamic,dynamic_sha=sha(world(s,dynamic)))
 def validate_request(r):
-    require(r['status'] in ('probe','batch') and any(r==request(r['status'],x,k) for x in plan(r['status']) for k in range(4)),'NOT_AUTHORIZED')
+    require(r['status'] in BATCHES and any(r==request(r['status'],x,k) for x in plan(r['status']) for k in range(4)),'NOT_AUTHORIZED')
     s=r['scene']
     cfg=read(D.parent/'e2/config'/f'{s}_multistart_starts.json')
     require(cfg['benchmark_image_id']==IMAGE and cfg['benchmark_world_sha256']==sha(ROOT/f'frozen/worlds/{s}/{s}.world'),'STATIC_WORLD')

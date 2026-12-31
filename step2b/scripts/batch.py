@@ -1,4 +1,4 @@
-"""Single-container CH4 raw-scan evaluation."""
+"""Shared CH4 SLAM episode transport and multiseed runner."""
 from contracts import *
 import subprocess as sp,sys,os,shutil,fcntl,time,traceback
 sys.path.insert(1,str(D))
@@ -6,7 +6,7 @@ sys.path.insert(2,str(D.parents[1]))
 sys.path.extend([str(ROOT/'step1e/scripts'),str(ROOT/'analysis/step1b')])
 import transport,probe,outcome
 from transport import output
-base=ROOT/'runs/step2b_closed_loop'
+base=None
 def write(p,obj):
     with p.open('x') as f:json.dump(obj,f,indent=2,allow_nan=False)
 def status(state,**meta):
@@ -24,14 +24,22 @@ def flags(r,ep):
     del params['obstacle_layer']
     require(expected==yaml.safe_load(derived.read_text()),'CONFIG_DIFF')
     target=':/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/navigation.yaml:ro'
+    if r['strategy']=='denoise':derived=ROOT/'configs/M3_denoise.yaml'
+    if r["status"]=="3A_R3":
+        derived=ROOT/"configs/M3_static_global_filtered.yaml"
+        ref=yaml.safe_load(original.read_text())
+        scan=ref["global_costmap"]["global_costmap"]["ros__parameters"]["obstacle_layer"]["scan"]
+        require(scan["topic"]=="/scan" and r["strategy"]=="ours","RAW_SOURCE")
+        scan["topic"]="/scan_static"
+        require(ref==yaml.safe_load(derived.read_text()),"R3_DIFF")
     if r['strategy']!='raw':opts[opts.index(str(original)+target)]=str(derived)+target
     extra=["-e","CH4_MOTION=intermittent"]
-    for p,target in [('scenes','/ch4/scenes'),('configs','/ch4/configs'),('step2b/scripts','/ch4/scripts'),
+    for p,target in [('scenes','/ch4/scenes'),('configs/step3','/ch4/configs/step3'),('configs/step1d','/ch4/configs/step1d'),('configs/step2b/corridor.sdf','/ch4/configs/step2b/corridor.sdf'),('step2b/scripts','/ch4/scripts'),
         ('frozen','/ch4/frozen'),('frozen/worlds/bookstore/models','/opt/benchmark_ws/simulation/worlds/bookstore/models'),
         (world(s,r['dynamic']),f'/opt/benchmark_ws/simulation/worlds/{s}/{s}.world')]:
         extra+=['-v',str(ROOT/p)+':'+target+':ro']
-    if r['strategy']!='raw':
-        extra+=['-v',str(ROOT/'.tmp/step2b/install/tag_ch4_dynamic_filter')+':/filter:ro','-v',str(ROOT/'configs/step2b/slam.yaml')+':/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/slam_toolbox_mapping.yaml:ro']
+    if r['strategy'] in FILTERS:
+        extra+=['-v',str(ROOT/'.tmp/step3/install/tag_ch4_dynamic_filter')+':/filter:ro','-v',str(ROOT/'configs/step2b/slam.yaml')+':/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/slam_toolbox_mapping.yaml:ro']
         extra+=['-e','CH4_FILTER=1']
     return opts[:-3]+extra+['-e','GZ_PARTITION=ch4_'+str(r['run_id'])]+opts[-3:]
 setup=transport.SETUP+'''
@@ -49,19 +57,20 @@ def verify():
     sp.run(['sha256sum','--quiet','-c','assets.sha256'],cwd=transport.H,check=True)
     for name in ('install','deployment'):
         sp.run(['sha256sum','--quiet','-c',name+'.sha256'],cwd=transport.LOCK,check=True)
-    sp.run(['sha256sum','--quiet','-c','docs/STEP2B.sha256'],cwd=ROOT,check=True)
-def check():
+    sp.run(['sha256sum','--quiet','-c','docs/STEP3.sha256'],cwd=ROOT,check=True)
+def check(mode):
     verify()
     ep=base/('check_'+str(time.time_ns()))
     ep.mkdir()
     cmd=setup+transport.PROBE+'''
 cd /ch4/scripts
-python3 -B -c "import inside,observe; from gz.msgs10.double_pb2 import Double"
+python3 -B -c "import inside,observe,verify_layer; from gz.msgs10.double_pb2 import Double"
+python3 -B -c 'from rclpy.qos import *; assert all(qos_check_compatible(p,qos_profile_sensor_data)[0]!=QoSCompatibility.ERROR for p in (qos_profile_sensor_data,QoSProfile(depth=10)))'
 for f in /ch4/configs/step1d/*.sdf /ch4/configs/step2b/*.sdf;do gz sdf -k "$f";done
 '''
-    sp.run(['docker','run','--rm',*flags(request('batch',plan('batch')[0],0),ep),cmd],check=True)
+    sp.run(['docker','run','--rm',*flags(request(mode,plan(mode)[0],0),ep),cmd],check=True)
     require(os.access(ep/'write_probe',os.W_OK),'WRITE')
-    write(ep/'pass.json',dict(time=time.time(),sha=sha(ROOT/'docs/STEP2B.sha256')))
+    write(ep/'pass.json',dict(time=time.time(),sha=sha(ROOT/'docs/STEP3.sha256')))
     print('PREFLIGHT_PASS')
 def execute(folder,r):
     free()
@@ -82,51 +91,151 @@ def execute(folder,r):
         require(not output('docker','ps','-aq','--no-trunc','--filter','id='+cid),'REMOVE')
         write(folder/'removed.json',dict(id=cid,status=st))
     return proc.returncode==0 and rc=='0'
-def run_one(mode,row,k):
-    r=request(mode,row,k)
-    folder=base/str(r['run_id'])
-    require(not folder.exists(),'DUPLICATE')
-    status('RUNNING',request=r)
-    require(execute(folder,r),'EXIT')
-    log=outcome.cleanup(folder,r)
+def contact_gate(e,r):
+    cfg=read(ROOT/'scenes/routes.json')[r['scene']]
+    expected={f"/world/{cfg['world']}/model/ch4_{n}/link/body/sensor/contact_{n}/contact" for n in cfg['bodies']}
+    links=list(probe.lines(e/'contact_health.jsonl'))
+    require(len(expected)==2 and len(links)>=5,'CONTACT_COUNT')
+    for v in links:
+        require(set(v['links'])==expected and v['live'] and all(min(x)>0 for x in v['links'].values()),'CONTACT')
+    return len(links)
+
+def accept(folder,r,out=None):
+    from session_end import EXHAUSTED
+    from failure_review import archive_failure
+    out=folder if out is None else out
     import layers,re
     e=folder/'episode'
+    outcome.cleanup(folder,r)
     layers.records(e)
-    if r["dynamic"]:
-        links=list(probe.lines(e/"contact_health.jsonl"))
-        require(sum(v["live"] and len(v["links"])==7 for v in links)>=5 and links[-1]["live"],"CONTACT")
+    reason=read(e/'result.json')['reason']
+    special=reason==EXHAUSTED or (reason=='WALL_TIMEOUT' and read(e/'actions.json')=={})
+    require(out==folder or special,'SUPPLEMENT_ONLY')
+    if r['dynamic']:
+        contact_gate(e,r)
     else:
-        truth=list(probe.lines(e/"truth.jsonl"))
-        require(len(truth)>5 and all(set(p)=={"mogi_bot"} for _,p in truth) and all(0<=b[0]-a[0]<1e9 for a,b in zip(truth,truth[1:])),"WORLD_TRUTH")
-        write(folder/"safety_source.json",dict(method="世界真值几何间隙复核",samples=len(truth),contact_sensor=None))
-    if mode=='probe':
-        require(not read(e/'actions.json') and not any(v['kind']=='START_ATTEMPT' for v in log),'START')
-        require(all(v['code']==0 for v in log if v['kind']=='REAP'),'EXIT')
-        return
-    layers.save(folder/'receipt.json',layers.evaluate(folder,r))
-    _,_,d=layers.start_transform(read(e/'world_start_pose.json'),read(e/'metrics/full_map_artifacts/numeric_tf_samples.json'))
-    layers.save(folder/'alignment.json',d)
-    if r['strategy']=='ours':
+        truth=list(probe.lines(e/'truth.jsonl'))
+        require(len(truth)>5 and all(set(p)=={'mogi_bot'} for _,p in truth) and all(0<=b[0]-a[0]<1e9 for a,b in zip(truth,truth[1:])),'WORLD_TRUTH')
+        write(out/'safety_source.json',dict(method='世界真值几何间隙复核',samples=len(truth),contact_sensor=None))
+    if special:
+        archive_failure(folder,r,out)
+    elif r['dynamic']:
+        layers.audit(folder,r)
+    else:
+        layers.save(out/'receipt.json',layers.evaluate(folder,r))
+        _,_,d=layers.start_transform(read(e/'world_start_pose.json'),read(e/'metrics/full_map_artifacts/numeric_tf_samples.json'))
+        layers.save(out/'alignment.json',d)
+    if r['dynamic']:
+        for name in ['map','global','local']:
+            series=read(out/(name+'_series.json'))
+            require(series and len(series)==read(out/'layers.json')[name]['frames'],'SERIES')
+    if r['strategy'] in FILTERS:
         final,=[l for l in (e/'filter.log').read_text().splitlines() if l.startswith('final ')]
         counts={k:int(v) for k,v in re.findall(r'(\w+)=(\d+)',final)}
+        require({'total_frames','bootstrap_tf_fallback_frames','post_bootstrap_tf_fallback_frames','core_fallback_frames','masked_beams'}<=counts.keys() and counts['total_frames']>0,'FILTER')
         ts=[v[0] for v in probe.lines(e/'filtered.jsonl')]
-        write(folder/'filter.json',dict(**counts,hz=(len(ts)-1)*1e9/(ts[-1]-ts[0])))
-    write(folder/'accepted.json',r)
+        write(out/'filter.json',dict(**counts,hz=(len(ts)-1)*1e9/(ts[-1]-ts[0])))
+    write(out/'accepted.json',r)
 
-if __name__=='__main__':
-    mode=sys.argv[1]
-    if mode=='check':check();sys.exit()
-    with (base/'lock').open('a') as f:
+def cold(folder,r):
+    evidence=outcome.cold(folder,r)
+    msg=evidence['error']['message']
+    require('persistent_lifecycle_gate.py' in msg or 'e1_runtime_readiness.py' in msg or msg=='MULTIPLE_RPC_FAILURES','NOT_COLD')
+    text=(folder/'episode/benchmark.log').read_text(errors='replace').lower()
+    text="\n".join(line for line in text.splitlines() if line!="[gazebo-1] failed to load driver: nvidia-drm")
+    require(not any(x in text for x in ('failed to load','failed to parse','invalidparameter','error code')),'TECHNICAL')
+    free()
+    return evidence
+
+def run_slot(mode,row):
+    for k in range(1 if mode=="3A_R3" else 4):
+        r=request(mode,row,k)
+        folder=base/str(r['run_id'])
+        if folder.exists():
+            require(read(folder/'episode/request.json')==r,'IDENTITY')
+            if (folder/'accepted.json').exists():
+                require(read(folder/'accepted.json')==r and read(folder/'receipt.json')['request']==r,'RECEIPT')
+                outcome.cleanup(folder,r)
+                return folder
+            supplement=base/'review'/folder.name
+            if (supplement/'accepted.json').exists():
+                from failure_review import failure
+                require(read(supplement/'accepted.json')==r and
+                        read(supplement/'receipt.json')==failure(folder,r),'SUPPLEMENT')
+                return folder
+            record=cold(folder,r)
+            path=base/(folder.name+'_cold.json')
+            if (folder/'cold.json').exists():path=folder/'cold.json'
+            if not path.exists():write(path,record)
+            require(record==read(path),'UNRESOLVED')
+        else:
+            status('RUNNING',request=r)
+            if execute(folder,r):
+                accept(folder,r)
+                return folder
+            write(folder/'cold.json',cold(folder,r))
+        require(mode!="3A_R3" and k<3,"COLD_LIMIT")
+
+def preflight(selected):
+    for i,mode in enumerate(BATCHES,1):
+        methods=['raw','ours'] if i==3 else ['raw','static_global','denoise','cluster_kf','ours']
+        scenes=[('bookstore','S0'),('corridor','C0')]
+        if i in (1,2):scenes=[scenes[i-1]]
+        specs=[(s,p,k,m,i!=3) for s,p in scenes for k in range(4301,4304 if i==3 else 4305) for m in methods]
+        expected=[[430000+1000*i+n,*v] for n,v in enumerate(specs,1)]
+        if mode=="3A_R3":
+            expected=[[431200+i,"bookstore","S0",4300+i,"ours",True] for i in (1,2,3,4)]
+        require(plan(mode)==expected,"PLAN")
+        for row in plan(mode):
+            r=request(mode,row,0)
+            validate_request(r)
+            opts=flags(r,base)
+            require(('CH4_FILTER=1' in opts)==(r['strategy'] in FILTERS),'FILTER_MOUNT')
+            if r['dynamic']:
+                import xml.etree.ElementTree as ET
+                tree=ET.parse(world(r['scene'],True))
+                cfg=read(ROOT/'scenes/routes.json')[r['scene']]
+                require(len(cfg['bodies'])==2 and tree.find('world').get('name')==cfg['world'],'WORLD')
+                for n in cfg['bodies']:
+                    require(tree.find(f".//model[@name='ch4_{n}']//sensor[@name='contact_{n}']/contact/collision") is not None,'CONTACT_SDF')
+    den=yaml.safe_load((ROOT/'configs/M3_denoise.yaml').read_text())
+    p=den['global_costmap']['global_costmap']['ros__parameters']
+    require(p['plugins'].pop(2)=='denoise_layer' and p.pop('denoise_layer')['plugin']=='nav2_costmap_2d::DenoiseLayer','DENOISE')
+    require(den==yaml.safe_load((transport.H/'M3.yaml').read_text()),'DENOISE_DIFF')
+    check(selected)
+
+def main():
+    global base
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--batch',required=True,choices=BATCHES)
+    parser.add_argument('--authorized',action='store_true')
+    args=parser.parse_args()
+    mode=args.batch
+    base=ROOT/'runs/step3_multiseed'/('batch'+mode.lower())
+    base.mkdir(parents=True,exist_ok=True)
+    with (base.parent/'lock').open('a') as f:
         fcntl.flock(f,fcntl.LOCK_NB|fcntl.LOCK_EX)
+        if not args.authorized:
+            preflight(mode)
+            return
+        verify()
+        digest=sha(ROOT/'docs/STEP3.sha256')
+        require(any(time.time()-read(p)['time']<43200 and read(p)['sha']==digest for p in base.glob('check_*/pass.json')),'CHECK')
+        freeze=base/'freeze.sha256'
+        if freeze.exists():require(sha(freeze)==digest,'DRIFT')
+        else:shutil.copyfile(ROOT/'docs/STEP3.sha256',freeze)
+        if (base/'batch_status.json').exists() and read(base/'batch_status.json')['state']=='COMPLETE':return
+        status('RUNNING',batch=mode)
         try:
+            for row in plan(mode):
+                verify()
+                folder=run_slot(mode,row)
+                print('ACCEPTED',folder.name,flush=True)
             verify()
-            require(any(time.time()-read(p)['time']<43200 and read(p)['sha']==sha(ROOT/'docs/STEP2B.sha256') for p in base.glob('check_*/pass.json')),'CHECK')
-            require(sys.argv[2:]==['--authorized'],'AUTH')
-            require(mode=="static","MODE")
-            rows=plan("batch")[4:]
-            require([x[0]+100 for x in rows]==list(range(421105,421109)) and all(not x[-1] for x in rows),"STATIC")
-            for row in rows:run_one("batch",row,1)
-            status('COMPLETE',mode=mode)
+            status('COMPLETE',batch=mode)
         except BaseException as exc:
             status('HOLD',error=repr(exc),prior=read(base/'batch_status.json'))
             raise
+
+if __name__=='__main__':main()

@@ -6,8 +6,15 @@ import rclpy
 from rclpy.utilities import get_rmw_implementation_identifier
 from runtime import E,save,trace,guards,collectors,Processes,benchmark,E2
 from adapters import Native
+from session_end import ExhaustionMonitor
 from response import lifecycle
 from scripts.e2 import read_gazebo_entity_pose as gp
+
+class MonitoredNative(ExhaustionMonitor, Native):
+    explorer_log = E / "explorer.log"
+
+    def record_exhaustion(self, event):
+        trace("EXPLORER_TERMINAL", evidence=event)
 
 def pose(r,cfg,alg):
     s=r['scene']
@@ -41,7 +48,7 @@ def main():
         os.environ.update(TAG_CH2_ALGORITHM_RUNTIME_SHA=a,TAG_CH2_EXPLORER_RUNTIME_SHA=x)
         collectors(stack,r['episode_id'],a)
         stack.launch('layers','python3','/ch4/scripts/observe.py')
-        adapter=Native(stack,r)
+        adapter=MonitoredNative(stack,r)
         adapter.prepare(manifest)
         pose(r,cfg,a)
         trace('READINESS_RPC',warnings=lifecycle(E))

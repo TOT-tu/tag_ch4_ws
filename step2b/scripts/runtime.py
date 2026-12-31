@@ -69,7 +69,7 @@ def benchmark(stack,r,cfg):
     pid = str(stack.launch('benchmark','ros2','launch',D/'benchmark.launch.py',
         'world:='+scene,*[f"{key}:={pose['world_'+key+'_m']}" for key in 'xyz'],
         'yaw:='+str(pose['world_yaw_rad'])))
-    if r['strategy']!='raw':
+    if r['strategy'] in ('cluster_kf','ours'):
         stack.launch('filter','/filter/lib/tag_ch4_dynamic_filter/filter_node','--ros-args','-p','use_sim_time:=true','-p','strategy:='+r['strategy'])
     summary = E/'persistent_lifecycle_gate_summary.json'
     sp.run(['python3',E1/'persistent_lifecycle_gate.py','--run-id',ep,

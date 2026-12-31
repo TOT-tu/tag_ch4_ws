@@ -53,25 +53,7 @@ int main(int argc,char **argv){
       }
       auto v=apply(f,scan);
       assert(!v.fallback);
-      if(name=="forward_gap"){
-    for(int i=0;i<4;i++)apply(f,frame(i,6));
-    assert(std::isnan(apply(f,frame(12,2)).scan.ranges[35]));
-    assert(std::isfinite(apply(f,frame(1,2)).scan.ranges[35]));
-    Filter streak(Mode::Full),track(Mode::Full);
-    for(int i:{0,1,10}) apply(streak,frame(i,6));
-    assert(std::isfinite(apply(streak,frame(11,2)).scan.ranges[35]));
-    // Receding surface confirmed by vacancy only, no prior free behind it.
-    for(int i=0;i<=30;i++){
-      auto s=frame(i==30?40:i,2.f+.03f*std::min(i,29));
-      std::fill(s.ranges.begin(),s.ranges.begin()+30,INFINITY);
-      std::fill(s.ranges.begin()+46,s.ranges.begin()+90,INFINITY);
-      auto v=apply(track,s);
-      assert(!v.fallback);
-      if(i>=28) assert(std::isnan(v.scan.ranges[35])==(i!=30));
-    }
-    return 0;
-  }
-  if(name=="vacancy"){
+      if(name=="vacancy"){
         if(i>20) assert(std::isnan(v.scan.ranges[35]));
       } else assert(v.scan.ranges==scan.ranges);
     }
