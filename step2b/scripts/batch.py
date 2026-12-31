@@ -25,7 +25,7 @@ def flags(r,ep):
     require(expected==yaml.safe_load(derived.read_text()),'CONFIG_DIFF')
     target=':/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/navigation.yaml:ro'
     if r['strategy']=='denoise':derived=ROOT/'configs/M3_denoise.yaml'
-    if r["status"]=="3A_R3":
+    if (r["strategy"] == "ours" and r["status"] in ("3A_R3", "3B", "3C")):
         derived=ROOT/"configs/M3_static_global_filtered.yaml"
         ref=yaml.safe_load(original.read_text())
         scan=ref["global_costmap"]["global_costmap"]["ros__parameters"]["obstacle_layer"]["scan"]
