@@ -25,7 +25,7 @@ def flags(r,ep):
     require(expected==yaml.safe_load(derived.read_text()),'CONFIG_DIFF')
     target=':/opt/benchmark_ws/install/bme_ros2_navigation/share/bme_ros2_navigation/config/navigation.yaml:ro'
     if r['strategy']=='denoise':derived=ROOT/'configs/M3_denoise.yaml'
-    if (r["strategy"] == "ours" and r["status"] in ("3A_R3", "3B", "3C")):
+    if (r["strategy"] == "ours" and r["status"] in ("3A_R3", "3B", "3C", "3D")):
         derived=ROOT/"configs/M3_static_global_filtered.yaml"
         ref=yaml.safe_load(original.read_text())
         scan=ref["global_costmap"]["global_costmap"]["ros__parameters"]["obstacle_layer"]["scan"]
@@ -138,12 +138,39 @@ def accept(folder,r,out=None):
     write(out/'accepted.json',r)
 
 def cold(folder,r):
-    evidence=outcome.cold(folder,r)
-    msg=evidence['error']['message']
-    require('persistent_lifecycle_gate.py' in msg or 'e1_runtime_readiness.py' in msg or msg=='MULTIPLE_RPC_FAILURES','NOT_COLD')
-    text=(folder/'episode/benchmark.log').read_text(errors='replace').lower()
+    e=folder/'episode'
+    log=outcome.cleanup(folder,r,cold_boot=True)
+    kinds={v['kind'] for v in log}
+    require(all(v['empty'] is True for v in log if v['kind']=='REAP'),'CLEANUP')
+    require('COLD_BOOT' in kinds and not kinds.intersection({'READY_STACK','START_ATTEMPT','SUBMIT'}),'NOT_PRESTART')
+    require(not output('docker','ps','-aq','--no-trunc','--filter','id='+read(folder/'container.json')['id']),'REMOVE')
+    roles=read(e/'cleanup.json')['roles']
+    if r['strategy'] in FILTERS and sorted(roles)==['benchmark','filter']:
+        require(not any((e/name).exists() for name in ('prestart_start_gate_audit.json','actions.json',
+                'result.json','control.json','nav_diagnostic','metrics/episode_boundary_events.jsonl'))
+                and not list(e.glob('decision_*.json')),'ACTION_UNCERTAIN')
+        error,=[v for v in log if v['kind']=='EXCEPTION']
+        evidence=dict(request=r,state='COLD',starts=0,error=error)
+    else:
+        evidence=outcome.cold(folder,r)
+    error=evidence['error']
+    msg=error['message']
+    timeout=error['error'] in ('TimeoutExpired','TimeoutError')
+    if 'persistent_lifecycle_gate.py' in msg and error['error']=='CalledProcessError':
+        gate=read(e/'persistent_lifecycle_gate_summary.json')
+        timeout=(gate['run_id']==r['episode_id'] and gate['status']=='FAIL' and
+                 gate['phase_results']=={'INITIAL_WAIT':False} and gate['rounds'] and
+                 gate['ended_wall_time']-gate['rounds'][0]['recorded_wall_time']>=gate['initial_deadline_s']-3)
+    require((timeout and ('persistent_lifecycle_gate.py' in msg or 'e1_runtime_readiness.py' in msg))
+            or (error['error']=='ValueError' and msg=='MULTIPLE_RPC_FAILURES'),'NOT_COLD')
+    text=(e/'benchmark.log').read_text(errors='replace').lower()
+    require('begin navigating' not in text,'ACTION_UNCERTAIN')
+    if 'filter' in roles:
+        text+='\n'+(e/'filter.log').read_text(errors='replace').lower()
     text="\n".join(line for line in text.splitlines() if line!="[gazebo-1] failed to load driver: nvidia-drm")
-    require(not any(x in text for x in ('failed to load','failed to parse','invalidparameter','error code')),'TECHNICAL')
+    require(not any(x in text for x in ('failed to load','failed to parse','invalidparameter','error code',
+                'invalid parameter','parameter mismatch','traceback','[fatal]','segmentation fault',
+                'no space left','not found in the plugin','terminate called')),'TECHNICAL')
     free()
     return evidence
 
@@ -185,6 +212,10 @@ def preflight(selected):
         expected=[[430000+1000*i+n,*v] for n,v in enumerate(specs,1)]
         if mode=="3A_R3":
             expected=[[431200+i,"bookstore","S0",4300+i,"ours",True] for i in (1,2,3,4)]
+        if mode=="3D":
+            expected=[[434001+i,s,p,k,m,True] for i,(s,p,k,m) in enumerate(
+                (s,p,k,m) for s,p in [("bookstore","S1"),("corridor","C1")]
+                for k in (4301,4302) for m in ("raw","ours"))]
         require(plan(mode)==expected,"PLAN")
         for row in plan(mode):
             r=request(mode,row,0)

@@ -8,7 +8,7 @@ from readback import verify_values
 
 def verify(r):
     filtered=r['strategy'] in ('cluster_kf','ours')
-    global_filtered=(r["strategy"] == "ours" and r["status"] in ("3A_R3", "3B", "3C"))
+    global_filtered=(r["strategy"] == "ours" and r["status"] in ("3A_R3", "3B", "3C", "3D"))
     source='/scan_static' if filtered else '/scan'
     node=rclpy.create_node('ch4_graph_audit')
     def check(name,expected):

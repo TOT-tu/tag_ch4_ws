@@ -59,3 +59,13 @@
   - [431202, bookstore, S0, 4302, ours, true]
   - [431203, bookstore, S0, 4303, ours, true]
   - [431204, bookstore, S0, 4304, ours, true]
+
+3D:
+  - [434001, "bookstore", "S1", 4301, "raw", true]
+  - [434002, "bookstore", "S1", 4301, "ours", true]
+  - [434003, "bookstore", "S1", 4302, "raw", true]
+  - [434004, "bookstore", "S1", 4302, "ours", true]
+  - [434005, "corridor", "C1", 4301, "raw", true]
+  - [434006, "corridor", "C1", 4301, "ours", true]
+  - [434007, "corridor", "C1", 4302, "raw", true]
+  - [434008, "corridor", "C1", 4302, "ours", true]

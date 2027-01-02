@@ -14,14 +14,14 @@ CONFIG=read(D/'methods.json')
 METHODS=CONFIG['methods']
 def limits(r):return CONFIG['scenes'][r['scene']]
 FILTERS=('cluster_kf','ours')
-BATCHES=('3A','3B','3C','3A_R3')
+BATCHES=('3A','3B','3C','3A_R3','3D')
 def plan(mode):
     return yaml.safe_load((ROOT/'configs/step3/plan.yaml').read_text())[mode]
 def request(mode,row,k):
     n,s,start,seed,strategy,dynamic=row
     require(0<=k<=3 and row in plan(mode),'IDENTITY')
     number=n+100*k
-    return dict(scene=s,start=start,block=('B0' if start=='S0' else start)+'-CH4',method='JDA',
+    return dict(scene=s,start=start,block={'S0':'B0','S1':'B1'}.get(start,start)+'-CH4',method='JDA',
         seed=seed,controller='M3',status=mode,slot=n,run_id=number,episode_id=f'CH4_{number}',
         strategy=strategy,dynamic=dynamic,dynamic_sha=sha(world(s,dynamic)))
 def validate_request(r):
